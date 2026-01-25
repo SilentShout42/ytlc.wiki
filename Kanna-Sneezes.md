@@ -87,6 +87,7 @@
 | 2025-05-19 | [There's A Dragon Ball TCG?!🤯 Unboxing A Nostalgic Booster Box & Mesmerizing Crochet🧶💛【HANDCAM】](https://www.youtube.com/watch?v=7mMSIbx4XjE) | [02:56:32](https://www.youtube.com/watch?v=7mMSIbx4XjE&t=10592s) |
 | 2025-05-22 | [The Grand Finale🔥First Doom Game!【DOOM: The Dark Ages】 Blind Playthrough!](https://www.youtube.com/watch?v=qFlnDRHx7kQ) | [00:36:16](https://www.youtube.com/watch?v=qFlnDRHx7kQ&t=2176s) |
 | 2025-05-22 | [The Grand Finale🔥First Doom Game!【DOOM: The Dark Ages】 Blind Playthrough!](https://www.youtube.com/watch?v=qFlnDRHx7kQ) | [01:44:48](https://www.youtube.com/watch?v=qFlnDRHx7kQ&t=6288s) |
+| 2025-05-27 | [Such Beautiful Lies!✨【Lies Of P】 Blind Playthrough!](https://www.youtube.com/watch?v=bO6qbNv-q1k) | [03:17:50](https://www.youtube.com/watch?v=bO6qbNv-q1k&t=11870s) |
 
 
 | Parameter       | Value |
@@ -94,4 +95,4 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Generated At    | 2025-05-24 21:21:06 UTC |
+| Generated At    | 2025-05-28 01:03:14 UTC |
