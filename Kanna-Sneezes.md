@@ -96,4 +96,6 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Generated At    | 2025-05-30 22:45:20 UTC |
+| Results Found   | 89 |
+| Lines Searched  | 1915607 |
+| Generated At    | 2025-06-05 01:37:05 UTC |
