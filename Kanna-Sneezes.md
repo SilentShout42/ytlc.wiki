@@ -146,7 +146,31 @@
 | 2025-12-14 | [Let's go! Starting my Super Hero adventure!🦇✨【Batman: Arkham Origins】Blind Playthrough!](https://www.youtube.com/watch?v=oT3qIUEm4Xk) | [02:54:02](https://www.youtube.com/watch?v=oT3qIUEm4Xk&t=10442s) |
 | 2025-12-19 | [Let's go!! Hunting Gogmazios w/Viewers!✨【Monster Hunter Wilds】& Exploring the new Winter event!](https://www.youtube.com/watch?v=lb-rXoNCdus) | [03:31:33](https://www.youtube.com/watch?v=lb-rXoNCdus&t=12693s) |
 | 2025-12-22 | [Opening Anime Figures, BJDs & Blind Boxes✨ 【Handcam】And cute Letters from You!💝](https://www.youtube.com/watch?v=S2H9L4fR2M8) | [01:49:36](https://www.youtube.com/watch?v=S2H9L4fR2M8&t=6576s) |
+| 2025-12-24 | [Watching a 50 year old Christmas movie!✨【WATCHALONG】Three wishes for Cinderella!](https://www.youtube.com/watch?v=NfseRukMOn4) | [00:15:16](https://www.youtube.com/watch?v=NfseRukMOn4&t=916s) |
+| 2025-12-25 | [Amazing combat & stunning Dresses!😍【Stellar Blade】Blind Playthrough!](https://www.youtube.com/watch?v=QLDKC0dSgV4) | [02:57:13](https://www.youtube.com/watch?v=QLDKC0dSgV4&t=10633s) |
+| 2025-12-25 | [Amazing combat & stunning Dresses!😍【Stellar Blade】Blind Playthrough!](https://www.youtube.com/watch?v=QLDKC0dSgV4) | [04:52:52](https://www.youtube.com/watch?v=QLDKC0dSgV4&t=17572s) |
 | 2025-12-30 | [Starting my very own cool Museum!!✨【Two Point Museum】](https://www.youtube.com/watch?v=gns1UT5Kj38) | [02:03:49](https://www.youtube.com/watch?v=gns1UT5Kj38&t=7429s) |
+| 2026-01-01 | [Reacting to Dark Souls lore✨ And other cozy chatting!](https://www.youtube.com/watch?v=CZIBhM8g7wg) | [04:13:05](https://www.youtube.com/watch?v=CZIBhM8g7wg&t=15185s) |
+| 2026-01-02 | [Diving into Act 3?! What horrors await me...😱【Hollow Knight: Silksong】Blind Playthrough](https://www.youtube.com/watch?v=fdXrA9zJWtg) | [04:58:49](https://www.youtube.com/watch?v=fdXrA9zJWtg&t=17929s) |
+| 2026-01-11 | [【DEBUT: The 2nd Chapter】 You have a Question for me?🔍🦆](https://www.youtube.com/watch?v=2E8mxY4NZn0) | [00:24:06](https://www.youtube.com/watch?v=2E8mxY4NZn0&t=1446s) |
+| 2026-01-12 | [Unboxing a NIKKE Booster Box!✨Trying to pull a 1000+ USD Card!【Handcam】& Cozy Knitting🧶](https://www.youtube.com/watch?v=6gf6qCFu0fw) | [01:07:23](https://www.youtube.com/watch?v=6gf6qCFu0fw&t=4043s) |
+| 2026-01-12 | [Unboxing a NIKKE Booster Box!✨Trying to pull a 1000+ USD Card!【Handcam】& Cozy Knitting🧶](https://www.youtube.com/watch?v=6gf6qCFu0fw) | [01:46:35](https://www.youtube.com/watch?v=6gf6qCFu0fw&t=6395s) |
+| 2026-01-12 | [Unboxing a NIKKE Booster Box!✨Trying to pull a 1000+ USD Card!【Handcam】& Cozy Knitting🧶](https://www.youtube.com/watch?v=6gf6qCFu0fw) | [02:46:54](https://www.youtube.com/watch?v=6gf6qCFu0fw&t=10014s) |
+| 2026-01-13 | [The Start of a new Adventure~ Playing for the very First Time!✨【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=ghOH4DPzU-k) | [00:05:58](https://www.youtube.com/watch?v=ghOH4DPzU-k&t=358s) |
+| 2026-01-13 | [The Start of a new Adventure~ Playing for the very First Time!✨【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=ghOH4DPzU-k) | [05:41:19](https://www.youtube.com/watch?v=ghOH4DPzU-k&t=20479s) |
+| 2026-01-15 | [Do I Just Press Buttons?! First Time Playing~【Stanley Parable】Blind Playthrough!](https://www.youtube.com/watch?v=DgthqQZan5U) | [00:07:41](https://www.youtube.com/watch?v=DgthqQZan5U&t=461s) |
+| 2026-01-15 | [Do I Just Press Buttons?! First Time Playing~【Stanley Parable】Blind Playthrough!](https://www.youtube.com/watch?v=DgthqQZan5U) | [00:42:41](https://www.youtube.com/watch?v=DgthqQZan5U&t=2561s) |
+| 2026-01-16 | [This game can't be that hard right?!🤨【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=g9wVy8BkCeM) | [23:59:57](https://www.youtube.com/watch?v=g9wVy8BkCeM&t=-3s) |
+| 2026-01-16 | [This game can't be that hard right?!🤨【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=g9wVy8BkCeM) | [00:38:44](https://www.youtube.com/watch?v=g9wVy8BkCeM&t=2324s) |
+| 2026-01-16 | [This game can't be that hard right?!🤨【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=g9wVy8BkCeM) | [03:08:51](https://www.youtube.com/watch?v=g9wVy8BkCeM&t=11331s) |
+| 2026-01-17 | [Should you play Reverse: 1999 in 2026?](https://www.youtube.com/watch?v=nk4o1UPsWHk) | [01:35:09](https://www.youtube.com/watch?v=nk4o1UPsWHk&t=5709s) |
+| 2026-01-20 | [First time playing~ I am zen ...totally!!😬【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=KF4Wr_CtrQM) | [01:38:17](https://www.youtube.com/watch?v=KF4Wr_CtrQM&t=5897s) |
+| 2026-01-20 | [First time playing~ I am zen ...totally!!😬【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=KF4Wr_CtrQM) | [03:11:33](https://www.youtube.com/watch?v=KF4Wr_CtrQM&t=11493s) |
+| 2026-01-20 | [First time playing~ I am zen ...totally!!😬【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=KF4Wr_CtrQM) | [04:51:04](https://www.youtube.com/watch?v=KF4Wr_CtrQM&t=17464s) |
+| 2026-01-22 | [Let's React to the Xbox Developer Direct!【WATCHALONG】w/Fable 4 & Beast of Reincarnation news!](https://www.youtube.com/watch?v=EhrijGWAW7s) | [00:03:42](https://www.youtube.com/watch?v=EhrijGWAW7s&t=222s) |
+| 2026-01-22 | [Let's React to the Xbox Developer Direct!【WATCHALONG】w/Fable 4 & Beast of Reincarnation news!](https://www.youtube.com/watch?v=EhrijGWAW7s) | [00:56:28](https://www.youtube.com/watch?v=EhrijGWAW7s&t=3388s) |
+| 2026-01-22 | [Let's React to the Xbox Developer Direct!【WATCHALONG】w/Fable 4 & Beast of Reincarnation news!](https://www.youtube.com/watch?v=EhrijGWAW7s) | [01:30:56](https://www.youtube.com/watch?v=EhrijGWAW7s&t=5456s) |
+| 2026-01-23 | [Handcam & ...Singing?!✨Duck girl shenanigans is happening today!](https://www.youtube.com/watch?v=pZB8tzNRAW0) | [01:59:28](https://www.youtube.com/watch?v=pZB8tzNRAW0&t=7168s) |
 
 
 | Parameter       | Value |
@@ -154,7 +178,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 147 |
-| Lines Searched  | 3008110 |
-| Generated At    | 2025-12-31 18:13:13 UTC |
-| Latest Live Chat | 2025-12-30 23:16:37 UTC |
+| Results Found   | 171 |
+| Lines Searched  | 3120385 |
+| Generated At    | 2026-01-24 16:56:05 UTC |
+| Latest Live Chat | 2026-01-24 00:44:33 UTC |
