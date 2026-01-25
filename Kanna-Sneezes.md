@@ -35,6 +35,7 @@ Search pattern: `(?i)bless you($|(\s+)?[k:])`
 | 2024-11-26 | [【ARK SURVIVAL EVOLVED】Chasing Dodo Birds! And Other Shenanigans~🦖✨ 【#VHistoricARK】](https://www.youtube.com/watch?v=w9IczynVNqA) | [00:11:34](https://www.youtube.com/watch?v=w9IczynVNqA&t=694s) |
 | 2024-11-26 | [【ARK SURVIVAL EVOLVED】Chasing Dodo Birds! And Other Shenanigans~🦖✨ 【#VHistoricARK】](https://www.youtube.com/watch?v=w9IczynVNqA) | [02:09:01](https://www.youtube.com/watch?v=w9IczynVNqA&t=7741s) |
 | 2024-11-30 | [First Time Experiencing Outer Wilds!🚀Solving Puzzles!【OUTER WILDS】](https://www.youtube.com/watch?v=dCkjY-cgem4) | [00:13:07](https://www.youtube.com/watch?v=dCkjY-cgem4&t=787s) |
+| 2024-12-03 | [【Powerwash Simulator】 Cleaning the world with @KannaYanagi](https://www.youtube.com/watch?v=vCjqiM04pgQ) | [02:20:27](https://www.youtube.com/watch?v=vCjqiM04pgQ&t=8427s) |
 | 2024-12-07 | [Going Through My Clip Tag!! And Watching Them Together~😳【MEMBERS STREAM】](https://www.youtube.com/watch?v=teWSxSxIws0) | [00:06:14](https://www.youtube.com/watch?v=teWSxSxIws0&t=374s) |
 | 2024-12-07 | [【ARK SURVIVAL EVOLVED】Final Day of the Event! Prepping For a Raid!✨🦖【#VHistoricARK】](https://www.youtube.com/watch?v=VfBrX8-_-1g) | [02:00:27](https://www.youtube.com/watch?v=VfBrX8-_-1g&t=7227s) |
 | 2024-12-07 | [【ARK SURVIVAL EVOLVED】Final Day of the Event! Prepping For a Raid!✨🦖【#VHistoricARK】](https://www.youtube.com/watch?v=VfBrX8-_-1g) | [03:12:41](https://www.youtube.com/watch?v=VfBrX8-_-1g&t=11561s) |
