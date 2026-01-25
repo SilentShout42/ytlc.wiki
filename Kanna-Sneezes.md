@@ -1,6 +1,7 @@
 | Date | Title | Timestamp
 |-------|-------|----------|
 | 2024-05-31 | [【TEKKEN 8】It's time for Tekken! - First fighting game Friday!](https://www.youtube.com/watch?v=al8yqmfTnDw) | [03:20:33](https://www.youtube.com/watch?v=al8yqmfTnDw&t=12033s) |
+| 2024-06-05 | [【PHASMOPHOBIA】Cute girls hunting ghosts!!](https://www.youtube.com/watch?v=b45MWvna36U) | [00:42:13](https://www.youtube.com/watch?v=b45MWvna36U&t=2533s) |
 | 2024-06-29 | [【10K CELEBRATION HANDCAM】Opening over 30 cute blind box figures!](https://www.youtube.com/watch?v=yMqO4zT_Dw8) | [03:18:54](https://www.youtube.com/watch?v=yMqO4zT_Dw8&t=11934s) |
 | 2024-06-29 | [【10K CELEBRATION HANDCAM】Opening over 30 cute blind box figures!](https://www.youtube.com/watch?v=yMqO4zT_Dw8) | [03:47:35](https://www.youtube.com/watch?v=yMqO4zT_Dw8&t=13655s) |
 | 2024-06-30 | [【MINECRAFT VSMP】Early morning chill times with the Minecraft server!](https://www.youtube.com/watch?v=7flO9wFnAtg) | [00:24:21](https://www.youtube.com/watch?v=7flO9wFnAtg&t=1461s) |
@@ -28,14 +29,14 @@
 | 2024-11-16 | [Time To Eradicate Some Space Bugs!✨1st Warhammer Game!!【Warhammer 40K: Space Marine 2】](https://www.youtube.com/watch?v=rP2u41S98A4) | [00:09:53](https://www.youtube.com/watch?v=rP2u41S98A4&t=593s) |
 | 2024-11-17 | [Big EN VTuber ARK Survival Evolved Server!! 【Announcement - #VHistoricARK】](https://www.youtube.com/watch?v=xz1-OsahVIM) | [00:05:29](https://www.youtube.com/watch?v=xz1-OsahVIM&t=329s) |
 | 2024-11-18 | [Chatting & Making Thumbnails~【MEMBERS STREAM】](https://www.youtube.com/watch?v=QYlDf09X4FE) | [01:00:51](https://www.youtube.com/watch?v=QYlDf09X4FE&t=3651s) |
-| 2024-11-25 | [Crochet & Blind Boxes Handcam!✨🧶 Crocheting A HUGE Blanket & Opening Cute Blind Boxes!【HANDCAM】](https://www.youtube.com/watch?v=4fGCVofUGTg) | [02:31:07](https://www.youtube.com/watch?v=4fGCVofUGTg&t=9067s) |
+| 2024-11-25 | [Crochet & Blind Boxes Handcam!✨🧶 Crocheting A HUGE Blanket & Opening Cute Blind Boxes!【HANDCAM】](https://www.youtube.com/watch?v=4fGCVofUGTg) | [02:31:04](https://www.youtube.com/watch?v=4fGCVofUGTg&t=9064s) |
 | 2024-11-25 | [Crochet & Blind Boxes Handcam!✨🧶 Crocheting A HUGE Blanket & Opening Cute Blind Boxes!【HANDCAM】](https://www.youtube.com/watch?v=4fGCVofUGTg) | [03:09:26](https://www.youtube.com/watch?v=4fGCVofUGTg&t=11366s) |
 | 2024-11-25 | [Crochet & Blind Boxes Handcam!✨🧶 Crocheting A HUGE Blanket & Opening Cute Blind Boxes!【HANDCAM】](https://www.youtube.com/watch?v=4fGCVofUGTg) | [03:44:20](https://www.youtube.com/watch?v=4fGCVofUGTg&t=13460s) |
 | 2024-11-26 | [【ARK SURVIVAL EVOLVED】Chasing Dodo Birds! And Other Shenanigans~🦖✨ 【#VHistoricARK】](https://www.youtube.com/watch?v=w9IczynVNqA) | [00:11:34](https://www.youtube.com/watch?v=w9IczynVNqA&t=694s) |
 | 2024-11-26 | [【ARK SURVIVAL EVOLVED】Chasing Dodo Birds! And Other Shenanigans~🦖✨ 【#VHistoricARK】](https://www.youtube.com/watch?v=w9IczynVNqA) | [02:09:01](https://www.youtube.com/watch?v=w9IczynVNqA&t=7741s) |
 | 2024-11-30 | [First Time Experiencing Outer Wilds!🚀Solving Puzzles!【OUTER WILDS】](https://www.youtube.com/watch?v=dCkjY-cgem4) | [00:13:07](https://www.youtube.com/watch?v=dCkjY-cgem4&t=787s) |
-| 2024-12-07 | [Going Through My Clip Tag!! And Watching Them Together~😳【MEMBERS STREAM】](https://www.youtube.com/watch?v=teWSxSxIws0) | [00:06:21](https://www.youtube.com/watch?v=teWSxSxIws0&t=381s) |
-| 2024-12-07 | [【ARK SURVIVAL EVOLVED】Final Day of the Event! Prepping For a Raid!✨🦖【#VHistoricARK】](https://www.youtube.com/watch?v=VfBrX8-_-1g) | [02:00:29](https://www.youtube.com/watch?v=VfBrX8-_-1g&t=7229s) |
+| 2024-12-07 | [Going Through My Clip Tag!! And Watching Them Together~😳【MEMBERS STREAM】](https://www.youtube.com/watch?v=teWSxSxIws0) | [00:06:14](https://www.youtube.com/watch?v=teWSxSxIws0&t=374s) |
+| 2024-12-07 | [【ARK SURVIVAL EVOLVED】Final Day of the Event! Prepping For a Raid!✨🦖【#VHistoricARK】](https://www.youtube.com/watch?v=VfBrX8-_-1g) | [02:00:27](https://www.youtube.com/watch?v=VfBrX8-_-1g&t=7227s) |
 | 2024-12-07 | [【ARK SURVIVAL EVOLVED】Final Day of the Event! Prepping For a Raid!✨🦖【#VHistoricARK】](https://www.youtube.com/watch?v=VfBrX8-_-1g) | [03:12:41](https://www.youtube.com/watch?v=VfBrX8-_-1g&t=11561s) |
 | 2024-12-17 | [In Gizeh, Egypt! - Blind Playthrough【INDIANA JONES AND THE GREAT CIRCLE】](https://www.youtube.com/watch?v=rzKPdL62hcM) | [03:53:42](https://www.youtube.com/watch?v=rzKPdL62hcM&t=14022s) |
 | 2024-12-20 | [Booster Box Unboxing!✨ Trying To Pull A Super Cool Dragon Card From Cardfight Vanguard!【HANDCAM】](https://www.youtube.com/watch?v=r8tiqKdPv1A) | [01:02:41](https://www.youtube.com/watch?v=r8tiqKdPv1A&t=3761s) |
@@ -44,38 +45,38 @@
 | 2025-01-23 | [Can You Beat Me In Fall Guys?!✨Playing With Viewers!!【FALL GUYS】](https://www.youtube.com/watch?v=Hm0lRtj6fKY) | [00:21:17](https://www.youtube.com/watch?v=Hm0lRtj6fKY&t=1277s) |
 | 2025-01-26 | [Chaos With Cuties In Mario Party!!✨【SUPER MARIO PARTY JAMBOREE】](https://www.youtube.com/watch?v=W6SAhip8qik) | [00:33:45](https://www.youtube.com/watch?v=W6SAhip8qik&t=2025s) |
 | 2025-02-21 | [Time To Clean Some Crime!!🧼🫧 No Crimes Being Done Here! Yeyeye!【CRIME SCENE CLEANER】](https://www.youtube.com/watch?v=XqFmkiNRiE8) | [01:53:50](https://www.youtube.com/watch?v=XqFmkiNRiE8&t=6830s) |
-| 2025-02-22 | [Non-Stop Space Horror & Jumpscares!😱【PREY 2017】Blind Playthrough!](https://www.youtube.com/watch?v=zka1kQYTxps) | [00:53:35](https://www.youtube.com/watch?v=zka1kQYTxps&t=3215s) |
-| 2025-02-23 | [The Space Mimics Can't Hurt Me Right?!😱【PREY 2017】Blind Playthrough!](https://www.youtube.com/watch?v=EJtCkRnkGJ0) | [00:13:24](https://www.youtube.com/watch?v=EJtCkRnkGJ0&t=804s) |
+| 2025-02-22 | [Non-Stop Space Horror & Jumpscares!😱【PREY 2017】Blind Playthrough!](https://www.youtube.com/watch?v=zka1kQYTxps) | [00:53:32](https://www.youtube.com/watch?v=zka1kQYTxps&t=3212s) |
+| 2025-02-23 | [The Space Mimics Can't Hurt Me Right?!😱【PREY 2017】Blind Playthrough!](https://www.youtube.com/watch?v=EJtCkRnkGJ0) | [00:13:22](https://www.youtube.com/watch?v=EJtCkRnkGJ0&t=802s) |
 | 2025-03-01 | [Bow Main Time!! Hunting For Cool Armors~✨🏹 Playing w/Viewers!【Monster Hunter Wilds】](https://www.youtube.com/watch?v=mA_JJVhyliU) | [05:05:41](https://www.youtube.com/watch?v=mA_JJVhyliU&t=18341s) |
 | 2025-03-05 | [Ship Model Kits!✨⚓ Building One Piece Ships!!【HANDCAM】](https://www.youtube.com/watch?v=JW-0Hzeu69M) | [00:38:01](https://www.youtube.com/watch?v=JW-0Hzeu69M&t=2281s) |
 | 2025-03-05 | [Ship Model Kits!✨⚓ Building One Piece Ships!!【HANDCAM】](https://www.youtube.com/watch?v=JW-0Hzeu69M) | [01:23:44](https://www.youtube.com/watch?v=JW-0Hzeu69M&t=5024s) |
 | 2025-03-06 | [Bow Main Hunter! Time For Armor Fashion?!✨🏹 Playing w/Viewers【Monster Hunter Wilds】](https://www.youtube.com/watch?v=aNQlfuswDFA) | [02:16:54](https://www.youtube.com/watch?v=aNQlfuswDFA&t=8214s) |
 | 2025-03-07 | [First Time Playing A Mecha Game!✨ Very Excited!【MECHA BREAK】](https://www.youtube.com/watch?v=sTwwN-6GElw) | [04:11:04](https://www.youtube.com/watch?v=sTwwN-6GElw&t=15064s) |
-| 2025-03-11 | [Rock & Stone!!✨ ⛏️Playing The 'Seven Years In Orbit' Event w/Viewers【DEEP ROCK GALACTIC】](https://www.youtube.com/watch?v=9QEfaEgSH88) | [03:30:01](https://www.youtube.com/watch?v=9QEfaEgSH88&t=12601s) |
-| 2025-03-19 | [Bow Main Hunter! High Rank Hunts & Armor Fashion!✨🏹 Playing w/Viewers【Monster Hunter Wilds】](https://www.youtube.com/watch?v=lD2JYlPYCkw) | [04:52:17](https://www.youtube.com/watch?v=lD2JYlPYCkw&t=17537s) |
+| 2025-03-11 | [Rock & Stone!!✨ ⛏️Playing The 'Seven Years In Orbit' Event w/Viewers【DEEP ROCK GALACTIC】](https://www.youtube.com/watch?v=9QEfaEgSH88) | [03:29:55](https://www.youtube.com/watch?v=9QEfaEgSH88&t=12595s) |
+| 2025-03-19 | [Bow Main Hunter! High Rank Hunts & Armor Fashion!✨🏹 Playing w/Viewers【Monster Hunter Wilds】](https://www.youtube.com/watch?v=lD2JYlPYCkw) | [04:52:15](https://www.youtube.com/watch?v=lD2JYlPYCkw&t=17535s) |
 | 2025-03-21 | [Pirate Ship Model Kit!✨⚓ Building One Piece Ships - Red Force!!【HANDCAM】](https://www.youtube.com/watch?v=xwGgMFrvVIA) | [04:05:49](https://www.youtube.com/watch?v=xwGgMFrvVIA&t=14749s) |
 | 2025-03-23 | [Huge Minecraft Server Opening!🎉⛏️ The Start Of A New Adventure!✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=31lrpNyk9hY) | [03:35:43](https://www.youtube.com/watch?v=31lrpNyk9hY&t=12943s) |
 | 2025-03-24 | [Duck Building & Adventuring In The Minecraft Server!✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=SPkf6rv1WcQ) | [03:48:07](https://www.youtube.com/watch?v=SPkf6rv1WcQ&t=13687s) |
 | 2025-03-25 | [I Love Minecraft!✨Going to Dinosaur Caves!【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=A3MUihpWfQA) | [04:31:26](https://www.youtube.com/watch?v=A3MUihpWfQA&t=16286s) |
-| 2025-03-28 | [Let's React To Cute New Girls Together!💖✨【Glitch Stars Outbreak - Debut Watchalong】](https://www.youtube.com/watch?v=pDZfwu9KUh4) | [01:10:01](https://www.youtube.com/watch?v=pDZfwu9KUh4&t=4201s) |
+| 2025-03-28 | [Let's React To Cute New Girls Together!💖✨【Glitch Stars Outbreak - Debut Watchalong】](https://www.youtube.com/watch?v=pDZfwu9KUh4) | [01:10:00](https://www.youtube.com/watch?v=pDZfwu9KUh4&t=4200s) |
 | 2025-03-30 | [Duck Adventures In Minecraft!🦆 Are You Ready?!【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=n1zFkmXA3iU) | [00:11:16](https://www.youtube.com/watch?v=n1zFkmXA3iU&t=676s) |
 | 2025-03-31 | [Trying To Pull The Cutest Psyduck Card!💖Opening Pokémon Heat Wave Arena~【HANDCAM】](https://www.youtube.com/watch?v=vPVw3eAKh-s) | [00:06:16](https://www.youtube.com/watch?v=vPVw3eAKh-s&t=376s) |
-| 2025-04-01 | [Detective VTuber Pranking People In Minecraft!🔍✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=8OpvO66HNtI) | [02:58:03](https://www.youtube.com/watch?v=8OpvO66HNtI&t=10683s) |
+| 2025-04-01 | [Detective VTuber Pranking People In Minecraft!🔍✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=8OpvO66HNtI) | [02:57:58](https://www.youtube.com/watch?v=8OpvO66HNtI&t=10678s) |
 | 2025-04-05 | [Early Morning Minecraft✨ Final Day In The Minecraft Server!【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=C-r-m_-r7Ls) | [00:05:06](https://www.youtube.com/watch?v=C-r-m_-r7Ls&t=306s) |
 | 2025-04-07 | [SteamPunk TCG Cards?!✨🤯 First Time Opening A Flesh & Blood Booster Box!【HANDCAM】](https://www.youtube.com/watch?v=4PxiZDDkEpg) | [02:14:21](https://www.youtube.com/watch?v=4PxiZDDkEpg&t=8061s) |
 | 2025-04-08 | [Duck Farming!【A Stream About Something】](https://www.youtube.com/watch?v=m8DkcR7XsMU) | [04:17:42](https://www.youtube.com/watch?v=m8DkcR7XsMU&t=15462s) |
-| 2025-04-11 | [Mizutsune & Zoh Shia! Let's Do Some High Rank Hunts✨🏹 Playing w/Viewers【Monster Hunter Wilds】](https://www.youtube.com/watch?v=2NnjD35nais) | [02:17:19](https://www.youtube.com/watch?v=2NnjD35nais&t=8239s) |
+| 2025-04-11 | [Mizutsune & Zoh Shia! Let's Do Some High Rank Hunts✨🏹 Playing w/Viewers【Monster Hunter Wilds】](https://www.youtube.com/watch?v=2NnjD35nais) | [02:17:15](https://www.youtube.com/watch?v=2NnjD35nais&t=8235s) |
 | 2025-04-12 | [Come Hunt With Me!✨🏹 High Rank Hunting w/Viewers【Monster Hunter Wilds】](https://www.youtube.com/watch?v=6ZxbKyL9XXo) | [02:56:54](https://www.youtube.com/watch?v=6ZxbKyL9XXo&t=10614s) |
 | 2025-04-12 | [Cute Girls Going Rock & Stone!!✨ ⛏️【DEEP ROCK GALACTIC】Easter Event Time!](https://www.youtube.com/watch?v=rjtC16FI7Sw) | [00:46:45](https://www.youtube.com/watch?v=rjtC16FI7Sw&t=2805s) |
 | 2025-04-15 | [Defeating Space Mimics!😱 And Also Getting Jumpscared Every 2 Seconds😅【PREY 2017】Blind Playthrough!](https://www.youtube.com/watch?v=XGcxlcDaZQ4) | [00:05:23](https://www.youtube.com/watch?v=XGcxlcDaZQ4&t=323s) |
 | 2025-04-15 | [Defeating Space Mimics!😱 And Also Getting Jumpscared Every 2 Seconds😅【PREY 2017】Blind Playthrough!](https://www.youtube.com/watch?v=XGcxlcDaZQ4) | [04:26:58](https://www.youtube.com/watch?v=XGcxlcDaZQ4&t=16018s) |
 | 2025-04-23 | [The New Adventure Continues!✨【Oblivion Remastered】 Completely Blind Playthrough!](https://www.youtube.com/watch?v=wz8VK5zeNPE) | [01:15:30](https://www.youtube.com/watch?v=wz8VK5zeNPE&t=4530s) |
-| 2025-04-23 | [The New Adventure Continues!✨【Oblivion Remastered】 Completely Blind Playthrough!](https://www.youtube.com/watch?v=wz8VK5zeNPE) | [03:14:50](https://www.youtube.com/watch?v=wz8VK5zeNPE&t=11690s) |
+| 2025-04-23 | [The New Adventure Continues!✨【Oblivion Remastered】 Completely Blind Playthrough!](https://www.youtube.com/watch?v=wz8VK5zeNPE) | [03:14:45](https://www.youtube.com/watch?v=wz8VK5zeNPE&t=11685s) |
 | 2025-04-24 | [First Time In Oblivion✨ Finding The Thieves Guild?!【Oblivion Remastered】 Blind Playthrough](https://www.youtube.com/watch?v=ZM6-Soe9QoU) | [00:34:13](https://www.youtube.com/watch?v=ZM6-Soe9QoU&t=2053s) |
-| 2025-04-24 | [First Time In Oblivion✨ Finding The Thieves Guild?!【Oblivion Remastered】 Blind Playthrough](https://www.youtube.com/watch?v=ZM6-Soe9QoU) | [04:20:56](https://www.youtube.com/watch?v=ZM6-Soe9QoU&t=15656s) |
+| 2025-04-24 | [First Time In Oblivion✨ Finding The Thieves Guild?!【Oblivion Remastered】 Blind Playthrough](https://www.youtube.com/watch?v=ZM6-Soe9QoU) | [04:20:52](https://www.youtube.com/watch?v=ZM6-Soe9QoU&t=15652s) |
 | 2025-04-25 | [Will The Clips Be Embarrassing?!✨😳【Clip Review】](https://www.youtube.com/watch?v=mZXKNviC5zs) | [03:18:35](https://www.youtube.com/watch?v=mZXKNviC5zs&t=11915s) |
 | 2025-04-26 | [First Time In Oblivion!✨ Joining The Mages Guild?!【Oblivion Remastered】 Blind Playthrough!](https://www.youtube.com/watch?v=38-9sQoGFfQ) | [02:31:27](https://www.youtube.com/watch?v=38-9sQoGFfQ&t=9087s) |
-| 2025-04-30 | [Come Play Monster Hunter With Cuties!✨🏹 【Monster Hunter Wilds】](https://www.youtube.com/watch?v=WE9u9ztiyT4) | [00:58:43](https://www.youtube.com/watch?v=WE9u9ztiyT4&t=3523s) |
+| 2025-04-30 | [Come Play Monster Hunter With Cuties!✨🏹 【Monster Hunter Wilds】](https://www.youtube.com/watch?v=WE9u9ztiyT4) | [00:58:40](https://www.youtube.com/watch?v=WE9u9ztiyT4&t=3520s) |
 | 2025-04-30 | [Come Play Monster Hunter With Cuties!✨🏹 【Monster Hunter Wilds】](https://www.youtube.com/watch?v=WE9u9ztiyT4) | [01:46:08](https://www.youtube.com/watch?v=WE9u9ztiyT4&t=6368s) |
 | 2025-05-05 | [Pokémon Booster Box Unboxing!✨ Amazing Glory Of Team Rocket Cards & Mesmerizing Crochet🧶💛【HANDCAM】](https://www.youtube.com/watch?v=GcBFbQppE8M) | [04:00:37](https://www.youtube.com/watch?v=GcBFbQppE8M&t=14437s) |
 | 2025-05-06 | [Detective Solving Mysteries For You!🔍🦆【Blue Prince】](https://www.youtube.com/watch?v=gtF03Uq5IaM) | [02:34:07](https://www.youtube.com/watch?v=gtF03Uq5IaM&t=9247s) |
