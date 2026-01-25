@@ -96,6 +96,12 @@
 | 2025-07-10 | [I Need To Confess Something...😳【Minecraft - VSMP 2】...I Might Be Addicted To Minecraft!!](https://www.youtube.com/watch?v=V_jIrFIuyN4) | [00:57:45](https://www.youtube.com/watch?v=V_jIrFIuyN4&t=3465s) |
 | 2025-07-10 | [I Need To Confess Something...😳【Minecraft - VSMP 2】...I Might Be Addicted To Minecraft!!](https://www.youtube.com/watch?v=V_jIrFIuyN4) | [03:30:03](https://www.youtube.com/watch?v=V_jIrFIuyN4&t=12603s) |
 | 2025-07-27 | [New Gorgeous Souls Game!✨【Wuchang: Fallen Feathers】 Blind Playthrough](https://www.youtube.com/watch?v=wzB_RUvaS2Q) | [01:48:20](https://www.youtube.com/watch?v=wzB_RUvaS2Q&t=6500s) |
+| 2025-08-17 | [Cute Girls Climbing Chaos✨ I Want To Make It To The Top!【PEAK】](https://www.youtube.com/watch?v=v5cdxTViQso) | [02:16:22](https://www.youtube.com/watch?v=v5cdxTViQso&t=8182s) |
+| 2025-08-18 | [Extremely Cute Cards!✨ Unboxing A Cardfight Vanguard Booster Box!【Handcam】& Cozy Chatting💓🦆](https://www.youtube.com/watch?v=5IEvRmRN5bo) | [03:09:13](https://www.youtube.com/watch?v=5IEvRmRN5bo&t=11353s) |
+| 2025-08-20 | [It's Time For Claire!✨ Playing Resident Evil 2 For The First Time!【Resident Evil 2】](https://www.youtube.com/watch?v=wPmJI14jxVA) | [02:54:10](https://www.youtube.com/watch?v=wPmJI14jxVA&t=10450s) |
+| 2025-08-29 | [Cozy co-working with my sweet kamos!💛🦆](https://www.youtube.com/watch?v=GUs3dDo4Ev8) | [00:17:37](https://www.youtube.com/watch?v=GUs3dDo4Ev8&t=1057s) |
+| 2025-09-06 | [Going To ...SPACE?! In Minecraft?!🚀🌕【Minecraft - Race To The Moon】](https://www.youtube.com/watch?v=amlGtruPlCU) | [22:39:36](https://www.youtube.com/watch?v=amlGtruPlCU&t=81576s) |
+| 2025-09-12 | [Fighting Cute & Terrifying Bugs!✨Blind Playthrough 【Hollow Knight: Silksong】](https://www.youtube.com/watch?v=kcwnUoujPVM) | [06:00:37](https://www.youtube.com/watch?v=kcwnUoujPVM&t=21637s) |
 
 
 | Parameter       | Value |
@@ -103,7 +109,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 96 |
-| Lines Searched  | 2221009 |
-| Generated At    | 2025-07-30 00:00:50 UTC |
-| Latest Live Chat | 2025-07-29 21:28:38 UTC |
+| Results Found   | 102 |
+| Lines Searched  | 2455712 |
+| Generated At    | 2025-09-13 21:37:08 UTC |
+| Latest Live Chat | 2025-09-13 19:43:55 UTC |
