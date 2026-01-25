@@ -92,6 +92,7 @@
 | 2025-06-06 | [Let's React to the The Summer Game Fest 2025!【WATCHALONG】 Official Co-Stream!✨](https://www.youtube.com/watch?v=N9vyt5qAP2c) | [01:41:13](https://www.youtube.com/watch?v=N9vyt5qAP2c&t=6073s) |
 | 2025-06-16 | [Digimon Booster Box Unboxing!✨ Opening World Convergence BT-21!【HANDCAM】 w/Mesmerizing Crochet🧶💛](https://www.youtube.com/watch?v=RRqgljO7sOM) | [00:22:07](https://www.youtube.com/watch?v=RRqgljO7sOM&t=1327s) |
 | 2025-06-17 | [Are Your Ready For Amazingly Cute Fashion?! ...I MEAN ACTION COMBAT😳?!!【Stellar Blade】](https://www.youtube.com/watch?v=7WWxVZ3bIF8) | [02:37:04](https://www.youtube.com/watch?v=7WWxVZ3bIF8&t=9424s) |
+| 2025-06-24 | [Collecting All The Cute Clothes And Slaying Monsters😳!!【Stellar Blade】](https://www.youtube.com/watch?v=opSJfdjZrjE) | [01:20:09](https://www.youtube.com/watch?v=opSJfdjZrjE&t=4809s) |
 
 
 | Parameter       | Value |
@@ -99,7 +100,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 92 |
-| Lines Searched  | 2009416 |
-| Generated At    | 2025-06-21 02:04:13 UTC |
-| Latest Live Chat | 2025-06-20 20:43:31 UTC |
+| Results Found   | 93 |
+| Lines Searched  | 2031438 |
+| Generated At    | 2025-06-26 23:00:20 UTC |
+| Latest Live Chat | 2025-06-26 20:38:55 UTC |
