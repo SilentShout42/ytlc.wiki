@@ -98,5 +98,5 @@
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
 | Results Found   | 90 |
-| Lines Searched  | 1955212 |
-| Generated At    | 2025-06-10 22:06:20 UTC |
+| Lines Searched  | 1968579 |
+| Generated At    | 2025-06-12 22:26:37 UTC |
