@@ -93,8 +93,8 @@
 | 2025-06-16 | [Digimon Booster Box Unboxing!✨ Opening World Convergence BT-21!【HANDCAM】 w/Mesmerizing Crochet🧶💛](https://www.youtube.com/watch?v=RRqgljO7sOM) | [00:22:07](https://www.youtube.com/watch?v=RRqgljO7sOM&t=1327s) |
 | 2025-06-17 | [Are Your Ready For Amazingly Cute Fashion?! ...I MEAN ACTION COMBAT😳?!!【Stellar Blade】](https://www.youtube.com/watch?v=7WWxVZ3bIF8) | [02:37:04](https://www.youtube.com/watch?v=7WWxVZ3bIF8&t=9424s) |
 | 2025-06-24 | [Collecting All The Cute Clothes And Slaying Monsters😳!!【Stellar Blade】](https://www.youtube.com/watch?v=opSJfdjZrjE) | [01:20:09](https://www.youtube.com/watch?v=opSJfdjZrjE&t=4809s) |
-| 2025-07-10 | [I Need To Confess Something...😳【Minecraft - VSMP 2】...I Might Be Addicted To Minecraft!!](https://www.youtube.com/watch?v=V_jIrFIuyN4) | [19:55:58](https://www.youtube.com/watch?v=V_jIrFIuyN4&t=71758s) |
-| 2025-07-10 | [I Need To Confess Something...😳【Minecraft - VSMP 2】...I Might Be Addicted To Minecraft!!](https://www.youtube.com/watch?v=V_jIrFIuyN4) | [22:28:16](https://www.youtube.com/watch?v=V_jIrFIuyN4&t=80896s) |
+| 2025-07-10 | [I Need To Confess Something...😳【Minecraft - VSMP 2】...I Might Be Addicted To Minecraft!!](https://www.youtube.com/watch?v=V_jIrFIuyN4) | [00:57:45](https://www.youtube.com/watch?v=V_jIrFIuyN4&t=3465s) |
+| 2025-07-10 | [I Need To Confess Something...😳【Minecraft - VSMP 2】...I Might Be Addicted To Minecraft!!](https://www.youtube.com/watch?v=V_jIrFIuyN4) | [03:30:03](https://www.youtube.com/watch?v=V_jIrFIuyN4&t=12603s) |
 
 
 | Parameter       | Value |
@@ -103,6 +103,6 @@
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
 | Results Found   | 95 |
-| Lines Searched  | 2103209 |
-| Generated At    | 2025-07-11 00:37:21 UTC |
+| Lines Searched  | 2103215 |
+| Generated At    | 2025-07-11 01:38:52 UTC |
 | Latest Live Chat | 2025-07-10 20:19:49 UTC |
