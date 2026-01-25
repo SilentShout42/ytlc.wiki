@@ -59,7 +59,7 @@ Search pattern: `(?i)bless you($|(\s+)?[k:])`
 | 2025-03-23 | [Huge Minecraft Server Opening!🎉⛏️ The Start Of A New Adventure!✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=31lrpNyk9hY) | [03:35:43](https://www.youtube.com/watch?v=31lrpNyk9hY&t=12943s) |
 | 2025-03-24 | [Duck Building & Adventuring In The Minecraft Server!✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=SPkf6rv1WcQ) | [03:48:07](https://www.youtube.com/watch?v=SPkf6rv1WcQ&t=13687s) |
 | 2025-03-25 | [I Love Minecraft!✨Going to Dinosaur Caves!【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=A3MUihpWfQA) | [04:31:26](https://www.youtube.com/watch?v=A3MUihpWfQA&t=16286s) |
-| 2025-03-29 | [Let's React To Cute New Girls Together!💖✨【Glitch Stars Outbreak - Debut Watchalong】](https://www.youtube.com/watch?v=pDZfwu9KUh4) | [01:10:00](https://www.youtube.com/watch?v=pDZfwu9KUh4&t=4200s) |
+| 2025-03-28 | [Let's React To Cute New Girls Together!💖✨【Glitch Stars Outbreak - Debut Watchalong】](https://www.youtube.com/watch?v=pDZfwu9KUh4) | [01:10:00](https://www.youtube.com/watch?v=pDZfwu9KUh4&t=4200s) |
 | 2025-03-30 | [Duck Adventures In Minecraft!🦆 Are You Ready?!【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=n1zFkmXA3iU) | [00:11:16](https://www.youtube.com/watch?v=n1zFkmXA3iU&t=676s) |
 | 2025-03-31 | [Trying To Pull The Cutest Psyduck Card!💖Opening Pokémon Heat Wave Arena~【HANDCAM】](https://www.youtube.com/watch?v=vPVw3eAKh-s) | [00:06:13](https://www.youtube.com/watch?v=vPVw3eAKh-s&t=373s) |
 | 2025-04-01 | [Detective VTuber Pranking People In Minecraft!🔍✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=8OpvO66HNtI) | [02:57:58](https://www.youtube.com/watch?v=8OpvO66HNtI&t=10678s) |
