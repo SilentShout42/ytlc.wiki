@@ -95,6 +95,7 @@
 | 2025-06-24 | [Collecting All The Cute Clothes And Slaying Monsters😳!!【Stellar Blade】](https://www.youtube.com/watch?v=opSJfdjZrjE) | [01:20:09](https://www.youtube.com/watch?v=opSJfdjZrjE&t=4809s) |
 | 2025-07-10 | [I Need To Confess Something...😳【Minecraft - VSMP 2】...I Might Be Addicted To Minecraft!!](https://www.youtube.com/watch?v=V_jIrFIuyN4) | [00:57:45](https://www.youtube.com/watch?v=V_jIrFIuyN4&t=3465s) |
 | 2025-07-10 | [I Need To Confess Something...😳【Minecraft - VSMP 2】...I Might Be Addicted To Minecraft!!](https://www.youtube.com/watch?v=V_jIrFIuyN4) | [03:30:03](https://www.youtube.com/watch?v=V_jIrFIuyN4&t=12603s) |
+| 2025-07-27 | [New Gorgeous Souls Game!✨【Wuchang: Fallen Feathers】 Blind Playthrough](https://www.youtube.com/watch?v=wzB_RUvaS2Q) | [01:48:20](https://www.youtube.com/watch?v=wzB_RUvaS2Q&t=6500s) |
 
 
 | Parameter       | Value |
@@ -102,7 +103,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 95 |
-| Lines Searched  | 2190914 |
-| Generated At    | 2025-07-26 17:04:36 UTC |
-| Latest Live Chat | 2025-07-25 19:55:52 UTC |
+| Results Found   | 96 |
+| Lines Searched  | 2204411 |
+| Generated At    | 2025-07-27 22:49:25 UTC |
+| Latest Live Chat | 2025-07-27 21:30:44 UTC |
