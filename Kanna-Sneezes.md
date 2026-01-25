@@ -100,8 +100,15 @@
 | 2025-08-18 | [Extremely Cute Cards!✨ Unboxing A Cardfight Vanguard Booster Box!【Handcam】& Cozy Chatting💓🦆](https://www.youtube.com/watch?v=5IEvRmRN5bo) | [03:09:13](https://www.youtube.com/watch?v=5IEvRmRN5bo&t=11353s) |
 | 2025-08-20 | [It's Time For Claire!✨ Playing Resident Evil 2 For The First Time!【Resident Evil 2】](https://www.youtube.com/watch?v=wPmJI14jxVA) | [02:54:10](https://www.youtube.com/watch?v=wPmJI14jxVA&t=10450s) |
 | 2025-08-29 | [Cozy co-working with my sweet kamos!💛🦆](https://www.youtube.com/watch?v=GUs3dDo4Ev8) | [00:17:37](https://www.youtube.com/watch?v=GUs3dDo4Ev8&t=1057s) |
-| 2025-09-06 | [Going To ...SPACE?! In Minecraft?!🚀🌕【Minecraft - Race To The Moon】](https://www.youtube.com/watch?v=amlGtruPlCU) | [22:39:36](https://www.youtube.com/watch?v=amlGtruPlCU&t=81576s) |
-| 2025-09-12 | [Fighting Cute & Terrifying Bugs!✨Blind Playthrough 【Hollow Knight: Silksong】](https://www.youtube.com/watch?v=kcwnUoujPVM) | [06:00:37](https://www.youtube.com/watch?v=kcwnUoujPVM&t=21637s) |
+| 2025-09-06 | [Going To ...SPACE?! In Minecraft?!🚀🌕【Minecraft - Race To The Moon】](https://www.youtube.com/watch?v=amlGtruPlCU) | [01:50:20](https://www.youtube.com/watch?v=amlGtruPlCU&t=6620s) |
+| 2025-09-12 | [Fighting Cute & Terrifying Bugs!✨Blind Playthrough 【Hollow Knight: Silksong】](https://www.youtube.com/watch?v=kcwnUoujPVM) | [04:14:57](https://www.youtube.com/watch?v=kcwnUoujPVM&t=15297s) |
+| 2025-09-13 | [Building A Rocket To The Moon~🚀🌕 Late Night Minecraft Shenanigans!【Minecraft - Race To The Moon】](https://www.youtube.com/watch?v=vo-KGUCmgkA) | [00:32:55](https://www.youtube.com/watch?v=vo-KGUCmgkA&t=1975s) |
+| 2025-09-17 | [Early Look At Arctic Awakening!❄️ Let's Play This Mysterious New Game!【Arctic Awakening】](https://www.youtube.com/watch?v=zYf1xOqyUPk) | [02:33:18](https://www.youtube.com/watch?v=zYf1xOqyUPk&t=9198s) |
+| 2025-09-21 | [Fighting Terrifying Bugs!😱 With A Heart Rate Monitor【Hollow Knight: Silksong】](https://www.youtube.com/watch?v=gACPiPaaHmM) | [03:01:07](https://www.youtube.com/watch?v=gACPiPaaHmM&t=10867s) |
+| 2025-09-22 | [Opening The Newest Pokémon Booster Boxes!✨【Handcam】& Mesmerizing Crochet!🧶](https://www.youtube.com/watch?v=P-ZV-CV3HsY) | [01:29:42](https://www.youtube.com/watch?v=P-ZV-CV3HsY&t=5382s) |
+| 2025-10-04 | [Swords! Samurai! Adventure!!✨⚔️【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=nwPRFUd3ajU) | [01:21:26](https://www.youtube.com/watch?v=nwPRFUd3ajU&t=4886s) |
+| 2025-10-04 | [Swords! Samurai! Adventure!!✨⚔️【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=nwPRFUd3ajU) | [02:39:25](https://www.youtube.com/watch?v=nwPRFUd3ajU&t=9565s) |
+| 2025-10-04 | [Swords! Samurai! Adventure!!✨⚔️【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=nwPRFUd3ajU) | [04:27:39](https://www.youtube.com/watch?v=nwPRFUd3ajU&t=16059s) |
 
 
 | Parameter       | Value |
@@ -109,7 +116,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 102 |
-| Lines Searched  | 2455712 |
-| Generated At    | 2025-09-13 21:37:08 UTC |
-| Latest Live Chat | 2025-09-13 19:43:55 UTC |
+| Results Found   | 109 |
+| Lines Searched  | 2552908 |
+| Generated At    | 2025-10-05 02:52:06 UTC |
+| Latest Live Chat | 2025-10-04 23:14:14 UTC |
