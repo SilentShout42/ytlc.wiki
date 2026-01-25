@@ -89,6 +89,7 @@
 | 2025-05-22 | [The Grand Finale🔥First Doom Game!【DOOM: The Dark Ages】 Blind Playthrough!](https://www.youtube.com/watch?v=qFlnDRHx7kQ) | [01:44:48](https://www.youtube.com/watch?v=qFlnDRHx7kQ&t=6288s) |
 | 2025-05-27 | [Such Beautiful Lies!✨【Lies Of P】 Blind Playthrough!](https://www.youtube.com/watch?v=bO6qbNv-q1k) | [03:17:50](https://www.youtube.com/watch?v=bO6qbNv-q1k&t=11870s) |
 | 2025-05-30 | [First Floor Cam Stream!🦆【 Celebration 】50.000 Subscriber Celebration!🥳](https://www.youtube.com/watch?v=OneD0UcW8QE) | [03:10:25](https://www.youtube.com/watch?v=OneD0UcW8QE&t=11425s) |
+| 2025-06-06 | [Let's React to the The Summer Game Fest 2025!【WATCHALONG】 Official Co-Stream!✨](https://www.youtube.com/watch?v=N9vyt5qAP2c) | [01:41:13](https://www.youtube.com/watch?v=N9vyt5qAP2c&t=6073s) |
 
 
 | Parameter       | Value |
@@ -96,6 +97,6 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 89 |
-| Lines Searched  | 1915607 |
-| Generated At    | 2025-06-05 01:37:05 UTC |
+| Results Found   | 90 |
+| Lines Searched  | 1930088 |
+| Generated At    | 2025-06-07 01:40:52 UTC |
