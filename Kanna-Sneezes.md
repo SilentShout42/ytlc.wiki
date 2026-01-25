@@ -109,6 +109,21 @@
 | 2025-10-04 | [Swords! Samurai! Adventure!!✨⚔️【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=nwPRFUd3ajU) | [01:21:26](https://www.youtube.com/watch?v=nwPRFUd3ajU&t=4886s) |
 | 2025-10-04 | [Swords! Samurai! Adventure!!✨⚔️【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=nwPRFUd3ajU) | [02:39:25](https://www.youtube.com/watch?v=nwPRFUd3ajU&t=9565s) |
 | 2025-10-04 | [Swords! Samurai! Adventure!!✨⚔️【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=nwPRFUd3ajU) | [04:27:39](https://www.youtube.com/watch?v=nwPRFUd3ajU&t=16059s) |
+| 2025-10-07 | [Let's Find Hot Springs?! 😳...I Mean SAMURAI COMBAT!✨!【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=L6Aga2c1P0c) | [05:29:57](https://www.youtube.com/watch?v=L6Aga2c1P0c&t=19797s) |
+| 2025-10-08 | [Cozy Chatting, Co-Working & Relaxing Music!💛🦆](https://www.youtube.com/watch?v=_dRPZ34vxl0) | [01:04:32](https://www.youtube.com/watch?v=_dRPZ34vxl0&t=3872s) |
+| 2025-10-12 | [I Have A GIANT Sword Now!✨Time to Hunt Down More Samurai!【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=JBdhajj-buU) | [03:08:28](https://www.youtube.com/watch?v=JBdhajj-buU&t=11308s) |
+| 2025-10-12 | [I Have A GIANT Sword Now!✨Time to Hunt Down More Samurai!【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=JBdhajj-buU) | [04:04:10](https://www.youtube.com/watch?v=JBdhajj-buU&t=14650s) |
+| 2025-10-15 | [Reacting to ALL Detective Conan Openings!✨【1996 - 2025】 名探偵コナンOPリアクション](https://www.youtube.com/watch?v=gjQ-kflC60c) | [01:56:09](https://www.youtube.com/watch?v=gjQ-kflC60c&t=6969s) |
+| 2025-10-15 | [Reacting to ALL Detective Conan Openings!✨【1996 - 2025】 名探偵コナンOPリアクション](https://www.youtube.com/watch?v=gjQ-kflC60c) | [02:59:04](https://www.youtube.com/watch?v=gjQ-kflC60c&t=10744s) |
+| 2025-10-20 | [Booster Box Unboxing!✨ Opening Epic Duel Masters Cards!【Handcam】& Mesmerizing Crochet!🧶](https://www.youtube.com/watch?v=PTGYvj_P-6c) | [00:21:28](https://www.youtube.com/watch?v=PTGYvj_P-6c&t=1288s) |
+| 2025-10-20 | [Booster Box Unboxing!✨ Opening Epic Duel Masters Cards!【Handcam】& Mesmerizing Crochet!🧶](https://www.youtube.com/watch?v=PTGYvj_P-6c) | [02:49:26](https://www.youtube.com/watch?v=PTGYvj_P-6c&t=10166s) |
+| 2025-10-22 | [Extreme Ninja Adventures!✨【Ninja Gaiden 4】Blind Playthrough!](https://www.youtube.com/watch?v=GxsopTuoI84) | [03:45:49](https://www.youtube.com/watch?v=GxsopTuoI84&t=13549s) |
+| 2025-10-25 | [A Grand New Monster Hunting Adventure!✨Playing w/Viewers!【Monster Hunter Rise: Sunbreak】](https://www.youtube.com/watch?v=37ZXhqim_RQ) | [00:14:45](https://www.youtube.com/watch?v=37ZXhqim_RQ&t=885s) |
+| 2025-10-26 | [I'm Good at this Game Right?!🤨✨【Hollow Knight: Silksong】Blind Playthrough](https://www.youtube.com/watch?v=w61rs4-5CYc) | [01:50:32](https://www.youtube.com/watch?v=w61rs4-5CYc&t=6632s) |
+| 2025-10-29 | [Hi~ I Missed You!✨ So Let's Have Some Fun!!](https://www.youtube.com/watch?v=K8p8STsR3b8) | [04:48:14](https://www.youtube.com/watch?v=K8p8STsR3b8&t=17294s) |
+| 2025-10-31 | [Cleaning Horrific Halloween Crimes!🎃✨【Crime Scene Cleaner】](https://www.youtube.com/watch?v=x6tGAq3kumU) | [01:15:38](https://www.youtube.com/watch?v=x6tGAq3kumU&t=4538s) |
+| 2025-10-31 | [【ASMR】Watch a Horror Movie with a Shy Girl😳👻♡ Sweet Voice ~ Cuddles ♡](https://www.youtube.com/watch?v=kBWQeOIxPqg) | [01:38:27](https://www.youtube.com/watch?v=kBWQeOIxPqg&t=5907s) |
+| 2025-11-02 | [Can You Learn Japanese Through Gaming? Let's Find Out!✨【Shujinkou】](https://www.youtube.com/watch?v=6kfZpVbClq0) | [00:49:45](https://www.youtube.com/watch?v=6kfZpVbClq0&t=2985s) |
 
 
 | Parameter       | Value |
@@ -116,7 +131,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 109 |
-| Lines Searched  | 2552908 |
-| Generated At    | 2025-10-05 02:52:06 UTC |
-| Latest Live Chat | 2025-10-04 23:14:14 UTC |
+| Results Found   | 124 |
+| Lines Searched  | 2676039 |
+| Generated At    | 2025-11-04 21:23:40 UTC |
+| Latest Live Chat | 2025-11-02 14:29:00 UTC |
