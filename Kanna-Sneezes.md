@@ -4,7 +4,7 @@ Search pattern: `(?i)bless you($|(\s+)?[k:])`
 | 2024-05-31 | [【TEKKEN 8】It's time for Tekken! - First fighting game Friday!](https://www.youtube.com/watch?v=al8yqmfTnDw) | [03:20:35](https://www.youtube.com/watch?v=al8yqmfTnDw&t=12035s) |
 | 2024-06-29 | [【10K CELEBRATION HANDCAM】Opening over 30 cute blind box figures!](https://www.youtube.com/watch?v=yMqO4zT_Dw8) | [03:18:54](https://www.youtube.com/watch?v=yMqO4zT_Dw8&t=11934s) |
 | 2024-06-29 | [【10K CELEBRATION HANDCAM】Opening over 30 cute blind box figures!](https://www.youtube.com/watch?v=yMqO4zT_Dw8) | [03:47:35](https://www.youtube.com/watch?v=yMqO4zT_Dw8&t=13655s) |
-| 2024-06-30 | [【MINECRAFT VSMP】Early morning chill times with the Minecraft server!](https://www.youtube.com/watch?v=7flO9wFnAtg) | [00:24:21](https://www.youtube.com/watch?v=7flO9wFnAtg&t=1461s) |
+| 2024-06-30 | [【MINECRAFT VSMP】Early morning chill times with the Minecraft server!](https://www.youtube.com/watch?v=7flO9wFnAtg) | [00:24:18](https://www.youtube.com/watch?v=7flO9wFnAtg&t=1458s) |
 | 2024-07-09 | [【ELDEN RING】Is it time for an epic boss fight?! - Shadow of the Erdtree](https://www.youtube.com/watch?v=pScZdmhLwDs) | [03:01:30](https://www.youtube.com/watch?v=pScZdmhLwDs&t=10890s) |
 | 2024-08-03 | [Duck in Minecraft!!【MINECRAFT VSMP】](https://www.youtube.com/watch?v=a-9HDlVMNPE) | [01:02:19](https://www.youtube.com/watch?v=a-9HDlVMNPE&t=3739s) |
 | 2024-08-12 | [This game is super WHOLESOME! Don't look at the thumbnail...【STELLAR BLADE】](https://www.youtube.com/watch?v=oNhg6CxA6qQ) | [02:59:15](https://www.youtube.com/watch?v=oNhg6CxA6qQ&t=10755s) |
@@ -58,9 +58,9 @@ Search pattern: `(?i)bless you($|(\s+)?[k:])`
 | 2025-03-23 | [Huge Minecraft Server Opening!🎉⛏️ The Start Of A New Adventure!✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=31lrpNyk9hY) | [03:35:43](https://www.youtube.com/watch?v=31lrpNyk9hY&t=12943s) |
 | 2025-03-24 | [Duck Building & Adventuring In The Minecraft Server!✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=SPkf6rv1WcQ) | [03:48:07](https://www.youtube.com/watch?v=SPkf6rv1WcQ&t=13687s) |
 | 2025-03-25 | [I Love Minecraft!✨Going to Dinosaur Caves!【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=A3MUihpWfQA) | [04:31:26](https://www.youtube.com/watch?v=A3MUihpWfQA&t=16286s) |
-| 2025-03-28 | [Let's React To Cute New Girls Together!💖✨【Glitch Stars Outbreak - Debut Watchalong】](https://www.youtube.com/watch?v=pDZfwu9KUh4) | [01:10:00](https://www.youtube.com/watch?v=pDZfwu9KUh4&t=4200s) |
+| 2025-03-29 | [Let's React To Cute New Girls Together!💖✨【Glitch Stars Outbreak - Debut Watchalong】](https://www.youtube.com/watch?v=pDZfwu9KUh4) | [01:10:00](https://www.youtube.com/watch?v=pDZfwu9KUh4&t=4200s) |
 | 2025-03-30 | [Duck Adventures In Minecraft!🦆 Are You Ready?!【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=n1zFkmXA3iU) | [00:11:16](https://www.youtube.com/watch?v=n1zFkmXA3iU&t=676s) |
-| 2025-03-31 | [Trying To Pull The Cutest Psyduck Card!💖Opening Pokémon Heat Wave Arena~【HANDCAM】](https://www.youtube.com/watch?v=vPVw3eAKh-s) | [00:06:16](https://www.youtube.com/watch?v=vPVw3eAKh-s&t=376s) |
+| 2025-03-31 | [Trying To Pull The Cutest Psyduck Card!💖Opening Pokémon Heat Wave Arena~【HANDCAM】](https://www.youtube.com/watch?v=vPVw3eAKh-s) | [00:06:13](https://www.youtube.com/watch?v=vPVw3eAKh-s&t=373s) |
 | 2025-04-01 | [Detective VTuber Pranking People In Minecraft!🔍✨【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=8OpvO66HNtI) | [02:57:58](https://www.youtube.com/watch?v=8OpvO66HNtI&t=10678s) |
 | 2025-04-05 | [Early Morning Minecraft✨ Final Day In The Minecraft Server!【Minecraft - Wild Frontiers】](https://www.youtube.com/watch?v=C-r-m_-r7Ls) | [00:05:06](https://www.youtube.com/watch?v=C-r-m_-r7Ls&t=306s) |
 | 2025-04-07 | [SteamPunk TCG Cards?!✨🤯 First Time Opening A Flesh & Blood Booster Box!【HANDCAM】](https://www.youtube.com/watch?v=4PxiZDDkEpg) | [02:14:21](https://www.youtube.com/watch?v=4PxiZDDkEpg&t=8061s) |
