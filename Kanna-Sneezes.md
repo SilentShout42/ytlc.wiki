@@ -146,6 +146,7 @@
 | 2025-12-14 | [Let's go! Starting my Super Hero adventure!🦇✨【Batman: Arkham Origins】Blind Playthrough!](https://www.youtube.com/watch?v=oT3qIUEm4Xk) | [02:54:02](https://www.youtube.com/watch?v=oT3qIUEm4Xk&t=10442s) |
 | 2025-12-19 | [Let's go!! Hunting Gogmazios w/Viewers!✨【Monster Hunter Wilds】& Exploring the new Winter event!](https://www.youtube.com/watch?v=lb-rXoNCdus) | [03:31:33](https://www.youtube.com/watch?v=lb-rXoNCdus&t=12693s) |
 | 2025-12-22 | [Opening Anime Figures, BJDs & Blind Boxes✨ 【Handcam】And cute Letters from You!💝](https://www.youtube.com/watch?v=S2H9L4fR2M8) | [01:49:36](https://www.youtube.com/watch?v=S2H9L4fR2M8&t=6576s) |
+| 2025-12-23 | [Saving Gotham!🦇✨Gotham during Christmas is still scary!【Batman: Arkham Origins】Blind Playthrough!](https://www.youtube.com/watch?v=niWup_ReUkI) | [03:13:47](https://www.youtube.com/watch?v=niWup_ReUkI&t=11627s) |
 | 2025-12-24 | [Watching a 50 year old Christmas movie!✨【WATCHALONG】Three wishes for Cinderella!](https://www.youtube.com/watch?v=NfseRukMOn4) | [00:15:16](https://www.youtube.com/watch?v=NfseRukMOn4&t=916s) |
 | 2025-12-25 | [Amazing combat & stunning Dresses!😍【Stellar Blade】Blind Playthrough!](https://www.youtube.com/watch?v=QLDKC0dSgV4) | [02:57:13](https://www.youtube.com/watch?v=QLDKC0dSgV4&t=10633s) |
 | 2025-12-25 | [Amazing combat & stunning Dresses!😍【Stellar Blade】Blind Playthrough!](https://www.youtube.com/watch?v=QLDKC0dSgV4) | [04:52:52](https://www.youtube.com/watch?v=QLDKC0dSgV4&t=17572s) |
@@ -171,6 +172,11 @@
 | 2026-01-22 | [Let's React to the Xbox Developer Direct!【WATCHALONG】w/Fable 4 & Beast of Reincarnation news!](https://www.youtube.com/watch?v=EhrijGWAW7s) | [00:56:28](https://www.youtube.com/watch?v=EhrijGWAW7s&t=3388s) |
 | 2026-01-22 | [Let's React to the Xbox Developer Direct!【WATCHALONG】w/Fable 4 & Beast of Reincarnation news!](https://www.youtube.com/watch?v=EhrijGWAW7s) | [01:30:56](https://www.youtube.com/watch?v=EhrijGWAW7s&t=5456s) |
 | 2026-01-23 | [Handcam & ...Singing?!✨Duck girl shenanigans is happening today!](https://www.youtube.com/watch?v=pZB8tzNRAW0) | [01:59:28](https://www.youtube.com/watch?v=pZB8tzNRAW0&t=7168s) |
+| 2026-01-26 | [Unboxing DanDaDan Cards & Figures!✨Booster Box Opening & Cozy Knitting🧶【Handcam】](https://www.youtube.com/watch?v=KOzTRRl9BhY) | [00:13:03](https://www.youtube.com/watch?v=KOzTRRl9BhY&t=783s) |
+| 2026-01-27 | [Playing HotS in 2026?!✨【Heroes of the Storm】](https://www.youtube.com/watch?v=RvI9AiW121E) | [03:09:26](https://www.youtube.com/watch?v=RvI9AiW121E&t=11366s) |
+| 2026-01-27 | [Playing HotS in 2026?!✨【Heroes of the Storm】](https://www.youtube.com/watch?v=RvI9AiW121E) | [03:45:58](https://www.youtube.com/watch?v=RvI9AiW121E&t=13558s) |
+| 2026-01-30 | [First time playing~ There's TWO Poison zones?!😱【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=YR7nb0fE9E0) | [00:09:52](https://www.youtube.com/watch?v=YR7nb0fE9E0&t=592s) |
+| 2026-01-30 | [First time playing~ There's TWO Poison zones?!😱【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=YR7nb0fE9E0) | [01:51:11](https://www.youtube.com/watch?v=YR7nb0fE9E0&t=6671s) |
 
 
 | Parameter       | Value |
@@ -178,7 +184,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 171 |
-| Lines Searched  | 3120385 |
-| Generated At    | 2026-01-24 16:56:05 UTC |
-| Latest Live Chat | 2026-01-24 00:44:33 UTC |
+| Results Found   | 177 |
+| Lines Searched  | 3162565 |
+| Generated At    | 2026-02-02 16:23:58 UTC |
+| Latest Live Chat | 2026-01-31 19:36:56 UTC |
