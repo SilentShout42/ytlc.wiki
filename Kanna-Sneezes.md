@@ -177,6 +177,19 @@
 | 2026-01-27 | [Playing HotS in 2026?!✨【Heroes of the Storm】](https://www.youtube.com/watch?v=RvI9AiW121E) | [03:45:58](https://www.youtube.com/watch?v=RvI9AiW121E&t=13558s) |
 | 2026-01-30 | [First time playing~ There's TWO Poison zones?!😱【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=YR7nb0fE9E0) | [00:09:52](https://www.youtube.com/watch?v=YR7nb0fE9E0&t=592s) |
 | 2026-01-30 | [First time playing~ There's TWO Poison zones?!😱【Dark Souls 2】Blind Playthrough](https://www.youtube.com/watch?v=YR7nb0fE9E0) | [01:51:11](https://www.youtube.com/watch?v=YR7nb0fE9E0&t=6671s) |
+| 2026-02-01 | [The Great Minecraft Farming Adventure Begins!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=KEndfPsv9X8) | [05:03:24](https://www.youtube.com/watch?v=KEndfPsv9X8&t=18204s) |
+| 2026-02-02 | [Life at the Farm is Tough!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=OjU73XLqLNg) | [00:08:10](https://www.youtube.com/watch?v=OjU73XLqLNg&t=490s) |
+| 2026-02-02 | [Life at the Farm is Tough!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=OjU73XLqLNg) | [04:11:03](https://www.youtube.com/watch?v=OjU73XLqLNg&t=15063s) |
+| 2026-02-03 | [Unboxing Reverse: 1999 Cards ...they look amazing?!✨& Cozy Knitting🧶【Handcam】](https://www.youtube.com/watch?v=BjNfoeSAZMI) | [01:32:20](https://www.youtube.com/watch?v=BjNfoeSAZMI&t=5540s) |
+| 2026-02-04 | [Farming can be relaxing right?💛🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=mSWP1e_8Qpc) | [00:51:05](https://www.youtube.com/watch?v=mSWP1e_8Qpc&t=3065s) |
+| 2026-02-04 | [Farming can be relaxing right?💛🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=mSWP1e_8Qpc) | [03:46:37](https://www.youtube.com/watch?v=mSWP1e_8Qpc&t=13597s) |
+| 2026-02-04 | [Farming can be relaxing right?💛🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=mSWP1e_8Qpc) | [04:34:31](https://www.youtube.com/watch?v=mSWP1e_8Qpc&t=16471s) |
+| 2026-02-04 | [Farming can be relaxing right?💛🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=mSWP1e_8Qpc) | [04:49:04](https://www.youtube.com/watch?v=mSWP1e_8Qpc&t=17344s) |
+| 2026-02-05 | [Building a cute farmhouse!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=Lq_ZLdHBVlc) | [00:06:22](https://www.youtube.com/watch?v=Lq_ZLdHBVlc&t=382s) |
+| 2026-02-05 | [Building a cute farmhouse!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=Lq_ZLdHBVlc) | [00:29:35](https://www.youtube.com/watch?v=Lq_ZLdHBVlc&t=1775s) |
+| 2026-02-05 | [Building a cute farmhouse!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=Lq_ZLdHBVlc) | [02:46:12](https://www.youtube.com/watch?v=Lq_ZLdHBVlc&t=9972s) |
+| 2026-02-06 | [What are we doing on the Farm today?!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=McqG11w17HA) | [00:28:53](https://www.youtube.com/watch?v=McqG11w17HA&t=1733s) |
+| 2026-02-06 | [What are we doing on the Farm today?!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=McqG11w17HA) | [01:07:12](https://www.youtube.com/watch?v=McqG11w17HA&t=4032s) |
 
 
 | Parameter       | Value |
@@ -184,7 +197,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 177 |
-| Lines Searched  | 3162565 |
-| Generated At    | 2026-02-02 16:23:58 UTC |
-| Latest Live Chat | 2026-01-31 19:36:56 UTC |
+| Results Found   | 190 |
+| Lines Searched  | 3206214 |
+| Generated At    | 2026-02-10 02:39:48 UTC |
+| Latest Live Chat | 2026-02-09 21:26:57 UTC |
