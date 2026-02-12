@@ -189,6 +189,7 @@
 | 2026-02-05 | [Building a cute farmhouse!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=Lq_ZLdHBVlc) | [02:46:12](https://www.youtube.com/watch?v=Lq_ZLdHBVlc&t=9972s) |
 | 2026-02-06 | [What are we doing on the Farm today?!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=McqG11w17HA) | [00:28:53](https://www.youtube.com/watch?v=McqG11w17HA&t=1733s) |
 | 2026-02-06 | [What are we doing on the Farm today?!✨🌽【Minecraft - VSMP 2: Farm Life】](https://www.youtube.com/watch?v=McqG11w17HA) | [01:07:12](https://www.youtube.com/watch?v=McqG11w17HA&t=4032s) |
+| 2026-02-10 | [Cute Girls going to Rock & Stone!!⛏️💥【Deep Rock Galactic】Aerunia 1 month anniversary!](https://www.youtube.com/watch?v=lE4OeQV5qfs) | [01:18:04](https://www.youtube.com/watch?v=lE4OeQV5qfs&t=4684s) |
 
 
 | Parameter       | Value |
@@ -196,7 +197,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 189 |
-| Lines Searched  | 3177004 |
-| Generated At    | 2026-02-10 19:42:13 UTC |
-| Latest Live Chat | 2026-02-09 21:26:57 UTC |
+| Results Found   | 190 |
+| Lines Searched  | 3183635 |
+| Generated At    | 2026-02-12 00:27:36 UTC |
+| Latest Live Chat | 2026-02-11 22:55:55 UTC |
