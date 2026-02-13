@@ -13,7 +13,7 @@
 | 2024-09-23 | [【BLACK MYTH WUKONG】Blind Playthrough! MONKE Time!✨🐒](https://www.youtube.com/watch?v=4NAY351o7QA) | [05:03:07](https://www.youtube.com/watch?v=4NAY351o7QA&t=18187s) |
 | 2024-09-27 | [Minecraft!! I love the block game~【MINECRAFT VSMP】](https://www.youtube.com/watch?v=Hh0qvx6JF90) | [03:22:24](https://www.youtube.com/watch?v=Hh0qvx6JF90&t=12144s) |
 | 2024-10-01 | [【MHW ICEBORNE】I LOVE MONSTER HUNTER!! Playing w/Viewers✨](https://www.youtube.com/watch?v=eemiCbF8dfA) | [03:04:17](https://www.youtube.com/watch?v=eemiCbF8dfA&t=11057s) |
-| 2024-10-04 | [【SOMA】Blind Playthrough! Playing SOMA because Until Dawn Killed my PC!](https://www.youtube.com/watch?v=myYi28UQoEk) | [04:10:20](https://www.youtube.com/watch?v=myYi28UQoEk&t=15020s) |
+| 2024-10-04 | [【SOMA】Blind Playthrough! Playing SOMA because Until Dawn Killed my PC! & Cover Release!!🎉](https://www.youtube.com/watch?v=myYi28UQoEk) | [04:10:20](https://www.youtube.com/watch?v=myYi28UQoEk&t=15020s) |
 | 2024-10-08 | [Minecraft Adventures With The Cutest Dinosaur! w/@ChioChompi  【MINECRAFT VSMP】](https://www.youtube.com/watch?v=p8Oly6HdDM0) | [02:36:28](https://www.youtube.com/watch?v=p8Oly6HdDM0&t=9388s) |
 | 2024-10-19 | [【PREY 2017】Blind Playthrough! Duck lost in space?!](https://www.youtube.com/watch?v=MGgvlmEGw3U) | [01:55:44](https://www.youtube.com/watch?v=MGgvlmEGw3U&t=6944s) |
 | 2024-10-19 | [【PREY 2017】Blind Playthrough! Duck lost in space?!](https://www.youtube.com/watch?v=MGgvlmEGw3U) | [03:30:30](https://www.youtube.com/watch?v=MGgvlmEGw3U&t=12630s) |
@@ -81,7 +81,7 @@
 | 2025-05-06 | [Detective Solving Mysteries For You!🔍🦆【Blue Prince】](https://www.youtube.com/watch?v=gtF03Uq5IaM) | [02:34:08](https://www.youtube.com/watch?v=gtF03Uq5IaM&t=9248s) |
 | 2025-05-07 | [First Time In Shivering Isles!✨【Oblivion Remastered】 Blind Playthrough!](https://www.youtube.com/watch?v=Rcf6OUIxLu0) | [01:14:26](https://www.youtube.com/watch?v=Rcf6OUIxLu0&t=4466s) |
 | 2025-05-10 | [Opening My VTuber Merch!!💓【HANDCAM】](https://www.youtube.com/watch?v=q5bgbvPy9pw) | [02:38:18](https://www.youtube.com/watch?v=q5bgbvPy9pw&t=9498s) |
-| 2025-05-15 | [Let's Play Beginning!🔥First Doom Game!【DOOM: The Dark Ages】](https://www.youtube.com/watch?v=CzU927ARnkA) | [03:37:09](https://www.youtube.com/watch?v=CzU927ARnkA&t=13029s) |
+| 2025-05-15 | [Let's The Journey Start!🔥First Doom Game!【DOOM: The Dark Ages】 Blind Playthrough!](https://www.youtube.com/watch?v=CzU927ARnkA) | [03:37:09](https://www.youtube.com/watch?v=CzU927ARnkA&t=13029s) |
 | 2025-05-16 | [Ripping Through Demons?!⚔️【DOOM: The Dark Ages】 Blind Playthrough!](https://www.youtube.com/watch?v=jF61hA6vNw8) | [02:35:19](https://www.youtube.com/watch?v=jF61hA6vNw8&t=9319s) |
 | 2025-05-19 | [There's A Dragon Ball TCG?!🤯 Unboxing A Nostalgic Booster Box & Mesmerizing Crochet🧶💛【HANDCAM】](https://www.youtube.com/watch?v=7mMSIbx4XjE) | [02:56:32](https://www.youtube.com/watch?v=7mMSIbx4XjE&t=10592s) |
 | 2025-05-22 | [The Grand Finale🔥First Doom Game!【DOOM: The Dark Ages】 Blind Playthrough!](https://www.youtube.com/watch?v=qFlnDRHx7kQ) | [00:36:16](https://www.youtube.com/watch?v=qFlnDRHx7kQ&t=2176s) |
@@ -115,6 +115,8 @@
 | 2025-10-08 | [Cozy Chatting, Co-Working & Relaxing Music!💛🦆](https://www.youtube.com/watch?v=_dRPZ34vxl0) | [01:04:32](https://www.youtube.com/watch?v=_dRPZ34vxl0&t=3872s) |
 | 2025-10-12 | [I Have A GIANT Sword Now!✨Time to Hunt Down More Samurai!【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=JBdhajj-buU) | [03:08:28](https://www.youtube.com/watch?v=JBdhajj-buU&t=11308s) |
 | 2025-10-12 | [I Have A GIANT Sword Now!✨Time to Hunt Down More Samurai!【Ghost of Yōtei】Blind Playthrough!](https://www.youtube.com/watch?v=JBdhajj-buU) | [04:04:10](https://www.youtube.com/watch?v=JBdhajj-buU&t=14650s) |
+| 2025-10-14 | [Great and Bad Norwegian Food!🍖🐟 Should You Eat it?](https://www.youtube.com/watch?v=Yld_hufY-I8) | [02:23:30](https://www.youtube.com/watch?v=Yld_hufY-I8&t=8610s) |
+| 2025-10-14 | [Great and Bad Norwegian Food!🍖🐟 Should You Eat it?](https://www.youtube.com/watch?v=Yld_hufY-I8) | [02:48:10](https://www.youtube.com/watch?v=Yld_hufY-I8&t=10090s) |
 | 2025-10-15 | [Reacting to ALL Detective Conan Openings!✨【1996 - 2025】 名探偵コナンOPリアクション](https://www.youtube.com/watch?v=gjQ-kflC60c) | [01:56:09](https://www.youtube.com/watch?v=gjQ-kflC60c&t=6969s) |
 | 2025-10-15 | [Reacting to ALL Detective Conan Openings!✨【1996 - 2025】 名探偵コナンOPリアクション](https://www.youtube.com/watch?v=gjQ-kflC60c) | [02:59:04](https://www.youtube.com/watch?v=gjQ-kflC60c&t=10744s) |
 | 2025-10-20 | [Booster Box Unboxing!✨ Opening Epic Duel Masters Cards!【Handcam】& Mesmerizing Crochet!🧶](https://www.youtube.com/watch?v=PTGYvj_P-6c) | [00:21:28](https://www.youtube.com/watch?v=PTGYvj_P-6c&t=1288s) |
@@ -126,6 +128,10 @@
 | 2025-10-31 | [Cleaning Horrific Halloween Crimes!🎃✨【Crime Scene Cleaner】](https://www.youtube.com/watch?v=x6tGAq3kumU) | [01:15:38](https://www.youtube.com/watch?v=x6tGAq3kumU&t=4538s) |
 | 2025-11-01 | [【ASMR】Watch a Horror Movie with a Shy Girl😳👻♡ Sweet Voice ~ Cuddles ♡](https://www.youtube.com/watch?v=kBWQeOIxPqg) | [01:38:27](https://www.youtube.com/watch?v=kBWQeOIxPqg&t=5907s) |
 | 2025-11-02 | [Can You Learn Japanese Through Gaming? Let's Find Out!✨【Shujinkou】](https://www.youtube.com/watch?v=6kfZpVbClq0) | [00:49:45](https://www.youtube.com/watch?v=6kfZpVbClq0&t=2985s) |
+| 2025-11-04 | [Cards & Knitting!🧶✨Opening Amazing Shadowverse Cards Today!【Handcam】& Knitting a Beanie!](https://www.youtube.com/watch?v=kGiyyIM72MU) | [00:11:39](https://www.youtube.com/watch?v=kGiyyIM72MU&t=699s) |
+| 2025-11-04 | [Cards & Knitting!🧶✨Opening Amazing Shadowverse Cards Today!【Handcam】& Knitting a Beanie!](https://www.youtube.com/watch?v=kGiyyIM72MU) | [00:36:04](https://www.youtube.com/watch?v=kGiyyIM72MU&t=2164s) |
+| 2025-11-04 | [Cards & Knitting!🧶✨Opening Amazing Shadowverse Cards Today!【Handcam】& Knitting a Beanie!](https://www.youtube.com/watch?v=kGiyyIM72MU) | [01:57:19](https://www.youtube.com/watch?v=kGiyyIM72MU&t=7039s) |
+| 2025-11-04 | [Cards & Knitting!🧶✨Opening Amazing Shadowverse Cards Today!【Handcam】& Knitting a Beanie!](https://www.youtube.com/watch?v=kGiyyIM72MU) | [04:04:03](https://www.youtube.com/watch?v=kGiyyIM72MU&t=14643s) |
 | 2025-11-05 | [The Roots Update is Here!✨🌳 Cute Girls Climbing Adventure!【PEAK】](https://www.youtube.com/watch?v=ZroT9FSfPLs) | [02:27:42](https://www.youtube.com/watch?v=ZroT9FSfPLs&t=8862s) |
 | 2025-11-07 | [First Time Playing Let's Go!✨【Clair Obscur: Expedition 33】Blind Playthrough!](https://www.youtube.com/watch?v=NKkLolE9zvo) | [04:39:10](https://www.youtube.com/watch?v=NKkLolE9zvo&t=16750s) |
 | 2025-11-07 | [First Time Playing Let's Go!✨【Clair Obscur: Expedition 33】Blind Playthrough!](https://www.youtube.com/watch?v=NKkLolE9zvo) | [06:05:12](https://www.youtube.com/watch?v=NKkLolE9zvo&t=21912s) |
@@ -197,7 +203,7 @@
 | Search Patterns | `(?i)bless you($\\|(\s+)?\[k:])` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 190 |
-| Lines Searched  | 3183635 |
-| Generated At    | 2026-02-12 00:27:36 UTC |
-| Latest Live Chat | 2026-02-11 22:55:55 UTC |
+| Results Found   | 196 |
+| Lines Searched  | 3190192 |
+| Generated At    | 2026-02-13 05:24:40 UTC |
+| Latest Live Chat | 2026-02-13 00:33:01 UTC |
