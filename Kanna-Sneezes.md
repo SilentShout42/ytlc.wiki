@@ -81,7 +81,7 @@
 | 2025-05-27 | [Such Beautiful Lies!✨【Lies Of P】 Blind Playthrough!](https://www.youtube.com/watch?v=bO6qbNv-q1k) | [03:17:49](https://www.youtube.com/watch?v=bO6qbNv-q1k&t=11869s) |
 | 2025-05-30 | [First Floor Cam Stream!🦆【 Celebration 】50.000 Subscriber Celebration!🥳](https://www.youtube.com/watch?v=OneD0UcW8QE) | [03:10:24](https://www.youtube.com/watch?v=OneD0UcW8QE&t=11424s) |
 | 2025-06-06 | [Let's React to the The Summer Game Fest 2025!【WATCHALONG】 Official Co-Stream!✨](https://www.youtube.com/watch?v=N9vyt5qAP2c) | [01:41:11](https://www.youtube.com/watch?v=N9vyt5qAP2c&t=6071s) |
-| 2025-06-14 | [This Duck Is Ready To Solve Mysteries For You!🔍🦆 【Blue Prince】](https://www.youtube.com/watch?v=A4xmUUgjpu0) | [25:56:35](https://www.youtube.com/watch?v=A4xmUUgjpu0&t=93395s) |
+| 2025-06-14 | [This Duck Is Ready To Solve Mysteries For You!🔍🦆 【Blue Prince】](https://www.youtube.com/watch?v=A4xmUUgjpu0) | [04:03:16](https://www.youtube.com/watch?v=A4xmUUgjpu0&t=14596s) |
 | 2025-06-16 | [Digimon Booster Box Unboxing!✨ Opening World Convergence BT-21!【HANDCAM】 w/Mesmerizing Crochet🧶💛](https://www.youtube.com/watch?v=RRqgljO7sOM) | [00:22:06](https://www.youtube.com/watch?v=RRqgljO7sOM&t=1326s) |
 | 2025-06-17 | [Are Your Ready For Amazingly Cute Fashion?! ...I MEAN ACTION COMBAT😳?!!【Stellar Blade】](https://www.youtube.com/watch?v=7WWxVZ3bIF8) | [02:37:03](https://www.youtube.com/watch?v=7WWxVZ3bIF8&t=9423s) |
 | 2025-06-24 | [Collecting All The Cute Clothes And Slaying Monsters😳!!【Stellar Blade】](https://www.youtube.com/watch?v=opSJfdjZrjE) | [01:20:08](https://www.youtube.com/watch?v=opSJfdjZrjE&t=4808s) |
@@ -199,13 +199,31 @@
 | 2026-04-19 | [They're TOO CUTE!✨ Playing the new Radiant Slime Sanctuary update!【Slime Rancher 2】](https://www.youtube.com/watch?v=QZT7nMVwd3w) | [05:42:18](https://www.youtube.com/watch?v=QZT7nMVwd3w&t=20538s) |
 | 2026-04-20 | [I'm absolutely SHOCKED! There's .. Black Lagoon TCG Cards?!🤯【Handcam】& cozy knitting!🧶](https://www.youtube.com/watch?v=tJkHXhKrLP0) | [00:16:29](https://www.youtube.com/watch?v=tJkHXhKrLP0&t=989s) |
 | 2026-04-21 | [Everything is SO CUTE!✨【Pokémon Mystery Dungeon: Explorers of Sky】](https://www.youtube.com/watch?v=Jz3MNh1njNQ) | [02:10:03](https://www.youtube.com/watch?v=Jz3MNh1njNQ&t=7803s), [02:54:33](https://www.youtube.com/watch?v=Jz3MNh1njNQ&t=10473s) |
+| 2026-04-26 | [Duck Detective ready to find all the things you lost under the couch!🦆🔍【Lost and Found Co.】](https://www.youtube.com/watch?v=uha3VDACrkI) | [02:33:43](https://www.youtube.com/watch?v=uha3VDACrkI&t=9223s), [03:07:29](https://www.youtube.com/watch?v=uha3VDACrkI&t=11249s), [04:34:12](https://www.youtube.com/watch?v=uha3VDACrkI&t=16452s) |
+| 2026-04-30 | [Heroes of Might & Magic is BACK?!🤯Let's dive into the new game!!【Heroes of Might & Magic: Olden Era】](https://www.youtube.com/watch?v=lPumgW_VvAQ) | [03:58:01](https://www.youtube.com/watch?v=lPumgW_VvAQ&t=14281s) |
+| 2026-05-01 | [Conquering the Realm through Turn-Based Strategy!✨【Heroes of Might & Magic: Olden Era】](https://www.youtube.com/watch?v=Ovn0__ukt1M) | [01:30:21](https://www.youtube.com/watch?v=Ovn0__ukt1M&t=5421s), [04:43:47](https://www.youtube.com/watch?v=Ovn0__ukt1M&t=17027s) |
+| 2026-05-03 | [My brain is EXPLODING~!😵‍💫 Come work with me!](https://www.youtube.com/watch?v=iuuWQG55mOI) | [00:26:04](https://www.youtube.com/watch?v=iuuWQG55mOI&t=1564s) |
+| 2026-05-04 | [Building an X-Wing model kit!✨ May the Force be with you!【Handcam】](https://www.youtube.com/watch?v=LZUmW5ztNcE) | [02:27:11](https://www.youtube.com/watch?v=LZUmW5ztNcE&t=8831s) |
+| 2026-05-05 | [This game is ADORABLE!✨ All my Pokémon dreams come true!【Pokémon Pokopia】](https://www.youtube.com/watch?v=U28LzfPEetc) | [01:43:01](https://www.youtube.com/watch?v=U28LzfPEetc&t=6181s) |
+| 2026-05-07 | [I'm my restless dreams... I see that house!【Blue Prince】The mysteries will be SOLVED!😤🦆](https://www.youtube.com/watch?v=uqU1oHvAzyk) | [06:27:34](https://www.youtube.com/watch?v=uqU1oHvAzyk&t=23254s) |
+| 2026-05-08 | [The Numbers!?! What do they mean?!!](https://www.youtube.com/watch?v=VfcugZvo5i0) | [05:13:24](https://www.youtube.com/watch?v=VfcugZvo5i0&t=18804s) |
+| 2026-05-09 | [My body is in shambles!](https://www.youtube.com/watch?v=X1T0hry3gZk) | [01:01:55](https://www.youtube.com/watch?v=X1T0hry3gZk&t=3715s) |
+| 2026-05-10 | [Two girls battling it out in Heroes!⚔️Who will be victorious?!🔥【Heroes of Might & Magic: Olden Era】](https://www.youtube.com/watch?v=sYqGyiexZ5w) | [03:19:54](https://www.youtube.com/watch?v=sYqGyiexZ5w&t=11994s), [04:39:02](https://www.youtube.com/watch?v=sYqGyiexZ5w&t=16742s) |
+| 2026-05-12 | [It's a hunt!! A hunt for ...KEYS!🔑✨【Blue Prince】](https://www.youtube.com/watch?v=8e081Vaik-4) | [00:03:42](https://www.youtube.com/watch?v=8e081Vaik-4&t=222s), [02:10:51](https://www.youtube.com/watch?v=8e081Vaik-4&t=7851s), [05:15:13](https://www.youtube.com/watch?v=8e081Vaik-4&t=18913s) |
+| 2026-05-14 | [The colors?! The flags?! I NEED TO KNOW WHAT IT MEANS!【Blue Prince】](https://www.youtube.com/watch?v=ddp4VUw3Sc4) | [06:10:27](https://www.youtube.com/watch?v=ddp4VUw3Sc4&t=22227s) |
+| 2026-05-15 | [Let the Brand New Adventure Begin!✨【Subnautica 2】Blind playthrough!](https://www.youtube.com/watch?v=NKX-TEBtzaw) | [03:37:30](https://www.youtube.com/watch?v=NKX-TEBtzaw&t=13050s), [05:23:00](https://www.youtube.com/watch?v=NKX-TEBtzaw&t=19380s) |
+| 2026-05-17 | [Duck Detective finding your cute lost stuff!🦆🔍【Lost and Found Co.】](https://www.youtube.com/watch?v=dbuUWqiPAM4) | [00:06:20](https://www.youtube.com/watch?v=dbuUWqiPAM4&t=380s) |
+| 2026-05-18 | [Cardfight!! Vanguard Booster Box Opening!✨ & Cozy Knitting🧶💛【Handcam】](https://www.youtube.com/watch?v=CladFNRStwM) | [02:53:54](https://www.youtube.com/watch?v=CladFNRStwM&t=10434s) |
+| 2026-05-19 | [Lady Detective at your Service!🔍🦆I'll Solve the Mystery for you!【Blue Prince】](https://www.youtube.com/watch?v=P-EbLNDO19w) | [00:31:38](https://www.youtube.com/watch?v=P-EbLNDO19w&t=1898s), [03:04:55](https://www.youtube.com/watch?v=P-EbLNDO19w&t=11095s), [04:09:22](https://www.youtube.com/watch?v=P-EbLNDO19w&t=14962s) |
+| 2026-05-22 | [How deep can you go?!😱 Let's find out!!【Subnautica 2】Blind playthrough!](https://www.youtube.com/watch?v=5T3yWOAETF8) | [00:43:32](https://www.youtube.com/watch?v=5T3yWOAETF8&t=2612s), [03:20:32](https://www.youtube.com/watch?v=5T3yWOAETF8&t=12032s) |
+| 2026-05-23 | [I can't stop the FASHION!✨Absolutely gorgeous sci-fi action time~!【Stellar Blade】](https://www.youtube.com/watch?v=HACKSZTxR_c) | [04:52:02](https://www.youtube.com/watch?v=HACKSZTxR_c&t=17522s) |
 
 | Parameter       | Value |
 |-----------------|-------|
 | Search Patterns | `((bless (yo)?u)\|gesund)` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 285 |
-| Lines Searched  | 3400325 |
-| Generated At    | 2026-04-30 01:50:05 UTC |
-| Latest Live Chat | 2026-04-28 20:34:21 UTC |
+| Results Found   | 313 |
+| Lines Searched  | 3476142 |
+| Generated At    | 2026-05-26 02:58:12 UTC |
+| Latest Live Chat | 2026-05-23 23:56:26 UTC |
