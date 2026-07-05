@@ -217,13 +217,19 @@
 | 2026-05-19 | [Lady Detective at your Service!🔍🦆I'll Solve the Mystery for you!【Blue Prince】](https://www.youtube.com/watch?v=P-EbLNDO19w) | [00:31:38](https://www.youtube.com/watch?v=P-EbLNDO19w&t=1898s), [03:04:55](https://www.youtube.com/watch?v=P-EbLNDO19w&t=11095s), [04:09:22](https://www.youtube.com/watch?v=P-EbLNDO19w&t=14962s) |
 | 2026-05-22 | [How deep can you go?!😱 Let's find out!!【Subnautica 2】Blind playthrough!](https://www.youtube.com/watch?v=5T3yWOAETF8) | [00:43:32](https://www.youtube.com/watch?v=5T3yWOAETF8&t=2612s), [03:20:32](https://www.youtube.com/watch?v=5T3yWOAETF8&t=12032s) |
 | 2026-05-23 | [I can't stop the FASHION!✨Absolutely gorgeous sci-fi action time~!【Stellar Blade】](https://www.youtube.com/watch?v=HACKSZTxR_c) | [04:52:02](https://www.youtube.com/watch?v=HACKSZTxR_c&t=17522s) |
+| 2026-05-28 | [Detective Maid reporting for duty!🦆🪶【Blue Prince】And making a Bingo for Mini E3 Week!✨](https://www.youtube.com/watch?v=L1q9YNJFA_o) | [04:33:28](https://www.youtube.com/watch?v=L1q9YNJFA_o&t=16408s) |
+| 2026-05-29 | [Frog?! Golf?! It's FROLF! The greatest game ever invented✨🐸【Ribbit King】](https://www.youtube.com/watch?v=eQMhoc3YuKk) | [03:55:07](https://www.youtube.com/watch?v=eQMhoc3YuKk&t=14107s) |
+| 2026-05-30 | [Let the Ratchet & Clank Adventure being!【Ratchet & Clank - 2002】The PlayStation 2 era is back!!](https://www.youtube.com/watch?v=DmxxHmmxstU) | [01:21:19](https://www.youtube.com/watch?v=DmxxHmmxstU&t=4879s) |
+| 2026-06-06 | [Come chat with me!💖 I'm just want to hang out with you~!](https://www.youtube.com/watch?v=JfauJjThhQ4) | [02:17:51](https://www.youtube.com/watch?v=JfauJjThhQ4&t=8271s) |
+| 2026-06-28 | [Let me Clean for you😘💓【Crime Scene Cleaner】](https://www.youtube.com/watch?v=FpkEGMnRQhU) | [03:43:23](https://www.youtube.com/watch?v=FpkEGMnRQhU&t=13403s) |
+| 2026-06-30 | [Let's play the cutest new Farming Game!✨🥕And everything is ...GIANT?!【Fourleaf Fields】](https://www.youtube.com/watch?v=aMAVlVd2nrY) | [03:27:21](https://www.youtube.com/watch?v=aMAVlVd2nrY&t=12441s) |
 
 | Parameter       | Value |
 |-----------------|-------|
 | Search Patterns | `((bless (yo)?u)\|gesund)` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 313 |
-| Lines Searched  | 3476142 |
-| Generated At    | 2026-05-26 02:58:12 UTC |
-| Latest Live Chat | 2026-05-23 23:56:26 UTC |
+| Results Found   | 319 |
+| Lines Searched  | 3584012 |
+| Generated At    | 2026-07-05 22:35:25 UTC |
+| Latest Live Chat | 2026-07-05 19:35:17 UTC |
