@@ -81,7 +81,7 @@
 | 2025-05-27 | [Such Beautiful Lies!✨【Lies Of P】 Blind Playthrough!](https://www.youtube.com/watch?v=bO6qbNv-q1k) | [03:17:49](https://www.youtube.com/watch?v=bO6qbNv-q1k&t=11869s) |
 | 2025-05-30 | [First Floor Cam Stream!🦆【 Celebration 】50.000 Subscriber Celebration!🥳](https://www.youtube.com/watch?v=OneD0UcW8QE) | [03:10:24](https://www.youtube.com/watch?v=OneD0UcW8QE&t=11424s) |
 | 2025-06-06 | [Let's React to the The Summer Game Fest 2025!【WATCHALONG】 Official Co-Stream!✨](https://www.youtube.com/watch?v=N9vyt5qAP2c) | [01:41:11](https://www.youtube.com/watch?v=N9vyt5qAP2c&t=6071s) |
-| 2025-06-14 | [This Duck Is Ready To Solve Mysteries For You!🔍🦆 【Blue Prince】](https://www.youtube.com/watch?v=A4xmUUgjpu0) | [04:03:16](https://www.youtube.com/watch?v=A4xmUUgjpu0&t=14596s) |
+| 2025-06-14 | [This Duck Is Ready To Solve Mysteries For You!🔍🦆 【Blue Prince】](https://www.youtube.com/watch?v=A4xmUUgjpu0) | [30:02:57](https://www.youtube.com/watch?v=A4xmUUgjpu0&t=108177s) |
 | 2025-06-16 | [Digimon Booster Box Unboxing!✨ Opening World Convergence BT-21!【HANDCAM】 w/Mesmerizing Crochet🧶💛](https://www.youtube.com/watch?v=RRqgljO7sOM) | [00:22:06](https://www.youtube.com/watch?v=RRqgljO7sOM&t=1326s) |
 | 2025-06-17 | [Are Your Ready For Amazingly Cute Fashion?! ...I MEAN ACTION COMBAT😳?!!【Stellar Blade】](https://www.youtube.com/watch?v=7WWxVZ3bIF8) | [02:37:03](https://www.youtube.com/watch?v=7WWxVZ3bIF8&t=9423s) |
 | 2025-06-24 | [Collecting All The Cute Clothes And Slaying Monsters😳!!【Stellar Blade】](https://www.youtube.com/watch?v=opSJfdjZrjE) | [01:20:08](https://www.youtube.com/watch?v=opSJfdjZrjE&t=4808s) |
@@ -223,13 +223,16 @@
 | 2026-06-06 | [Come chat with me!💖 I'm just want to hang out with you~!](https://www.youtube.com/watch?v=JfauJjThhQ4) | [02:17:51](https://www.youtube.com/watch?v=JfauJjThhQ4&t=8271s) |
 | 2026-06-28 | [Let me Clean for you😘💓【Crime Scene Cleaner】](https://www.youtube.com/watch?v=FpkEGMnRQhU) | [03:43:23](https://www.youtube.com/watch?v=FpkEGMnRQhU&t=13403s) |
 | 2026-06-30 | [Let's play the cutest new Farming Game!✨🥕And everything is ...GIANT?!【Fourleaf Fields】](https://www.youtube.com/watch?v=aMAVlVd2nrY) | [03:27:21](https://www.youtube.com/watch?v=aMAVlVd2nrY&t=12441s) |
+| 2026-07-12 | [Exploring the new world!! And all the new PALS!✨【Palworld】18 VTuber Palworld server💖](https://www.youtube.com/watch?v=bJaaeFyVOb0) | [03:46:46](https://www.youtube.com/watch?v=bJaaeFyVOb0&t=13606s) |
+| 2026-07-17 | [The New Pals are SO CUTE!💖【Palworld】18 VTuber Palworld server](https://www.youtube.com/watch?v=xqsxxJ4eTk4) | [03:31:54](https://www.youtube.com/watch?v=xqsxxJ4eTk4&t=12714s), [04:46:43](https://www.youtube.com/watch?v=xqsxxJ4eTk4&t=17203s) |
+| 2026-07-18 | [It's been a week of Palworld 1.0!✨How did it go?!【Palworld】18 VTuber Palworld server](https://www.youtube.com/watch?v=Dal5XS8UtVI) | [03:42:16](https://www.youtube.com/watch?v=Dal5XS8UtVI&t=13336s) |
 
 | Parameter       | Value |
 |-----------------|-------|
 | Search Patterns | `((bless (yo)?u)\|gesund)` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 319 |
-| Lines Searched  | 3584012 |
-| Generated At    | 2026-07-05 22:35:25 UTC |
-| Latest Live Chat | 2026-07-05 19:35:17 UTC |
+| Results Found   | 323 |
+| Lines Searched  | 3634405 |
+| Generated At    | 2026-07-19 00:51:47 UTC |
+| Latest Live Chat | 2026-07-18 20:28:04 UTC |
