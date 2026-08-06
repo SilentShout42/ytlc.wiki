@@ -223,7 +223,7 @@
 | 2026-06-06 | [Come chat with me!💖 I'm just want to hang out with you~!](https://www.youtube.com/watch?v=JfauJjThhQ4) | [02:17:51](https://www.youtube.com/watch?v=JfauJjThhQ4&t=8271s) |
 | 2026-06-28 | [Let me Clean for you😘💓【Crime Scene Cleaner】](https://www.youtube.com/watch?v=FpkEGMnRQhU) | [03:43:23](https://www.youtube.com/watch?v=FpkEGMnRQhU&t=13403s) |
 | 2026-06-30 | [Let's play the cutest new Farming Game!✨🥕And everything is ...GIANT?!【Fourleaf Fields】](https://www.youtube.com/watch?v=aMAVlVd2nrY) | [03:27:21](https://www.youtube.com/watch?v=aMAVlVd2nrY&t=12441s) |
-| 2026-07-07 | [Doom Slayer with a ...SPEAR?!🔥Let's Play the DLC 【Doom: Dark Ages  | Revelations】Blind Playthrough!](https://www.youtube.com/watch?v=R4j_Jv_yJog) | [04:27:06](https://www.youtube.com/watch?v=R4j_Jv_yJog&t=16026s) |
+| 2026-07-07 | [Doom Slayer with a ...SPEAR?!🔥Let's Play the DLC 【Doom: Dark Ages  \| Revelations】Blind Playthrough!](https://www.youtube.com/watch?v=R4j_Jv_yJog) | [04:27:06](https://www.youtube.com/watch?v=R4j_Jv_yJog&t=16026s) |
 | 2026-07-12 | [Exploring the new world!! And all the new PALS!✨【Palworld】18 VTuber Palworld server💖](https://www.youtube.com/watch?v=bJaaeFyVOb0) | [03:46:46](https://www.youtube.com/watch?v=bJaaeFyVOb0&t=13606s) |
 | 2026-07-16 | [Exploring the new Sky Islands?! And all the new PALS!✨【Palworld】18 VTuber Palworld server💖](https://www.youtube.com/watch?v=e7OBcYedJvE) | [01:09:52](https://www.youtube.com/watch?v=e7OBcYedJvE&t=4192s) |
 | 2026-07-17 | [The New Pals are SO CUTE!💖【Palworld】18 VTuber Palworld server](https://www.youtube.com/watch?v=xqsxxJ4eTk4) | [03:31:54](https://www.youtube.com/watch?v=xqsxxJ4eTk4&t=12714s), [04:46:43](https://www.youtube.com/watch?v=xqsxxJ4eTk4&t=17203s) |
@@ -241,5 +241,5 @@
 | Minimum Matches | 5 |
 | Results Found   | 332 |
 | Lines Searched  | 3676940 |
-| Generated At    | 2026-08-06 00:38:47 UTC |
+| Generated At    | 2026-08-06 00:46:58 UTC |
 | Latest Live Chat | 2026-08-05 22:34:12 UTC |
