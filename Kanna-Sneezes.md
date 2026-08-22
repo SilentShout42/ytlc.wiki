@@ -243,9 +243,10 @@
 | Parameter       | Value |
 |-----------------|-------|
 | Search Patterns | `((bless (yo)?u)\|gesund)` |
+| Profile         | kanna |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
 | Results Found   | 339 |
-| Lines Searched  | 3709722 |
-| Generated At    | 2026-08-22 00:38:44 UTC |
+| Lines Searched  | 3968717 |
+| Generated At    | 2026-08-22 01:34:05 UTC |
 | Latest Live Chat | 2026-08-21 20:06:49 UTC |
