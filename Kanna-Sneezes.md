@@ -221,6 +221,7 @@
 | 2026-05-29 | [Frog?! Golf?! It's FROLF! The greatest game ever invented✨🐸【Ribbit King】](https://www.youtube.com/watch?v=eQMhoc3YuKk) | [03:55:07](https://www.youtube.com/watch?v=eQMhoc3YuKk&t=14107s) |
 | 2026-05-30 | [Let the Ratchet & Clank Adventure being!【Ratchet & Clank - 2002】The PlayStation 2 era is back!!](https://www.youtube.com/watch?v=DmxxHmmxstU) | [01:21:19](https://www.youtube.com/watch?v=DmxxHmmxstU&t=4879s) |
 | 2026-06-06 | [Come chat with me!💖 I'm just want to hang out with you~!](https://www.youtube.com/watch?v=JfauJjThhQ4) | [02:17:51](https://www.youtube.com/watch?v=JfauJjThhQ4&t=8271s) |
+| 2026-06-26 | [It's time to start an amazing Space Adventure!✨【Ratchet & Clank 2: Going Commando】](https://www.youtube.com/watch?v=GtkFK3UQgP8) | [00:19:43](https://www.youtube.com/watch?v=GtkFK3UQgP8&t=1183s), [01:32:24](https://www.youtube.com/watch?v=GtkFK3UQgP8&t=5544s) |
 | 2026-06-28 | [Let me Clean for you😘💓【Crime Scene Cleaner】](https://www.youtube.com/watch?v=FpkEGMnRQhU) | [03:43:23](https://www.youtube.com/watch?v=FpkEGMnRQhU&t=13403s) |
 | 2026-06-30 | [Let's play the cutest new Farming Game!✨🥕And everything is ...GIANT?!【Fourleaf Fields】](https://www.youtube.com/watch?v=aMAVlVd2nrY) | [03:27:21](https://www.youtube.com/watch?v=aMAVlVd2nrY&t=12441s) |
 | 2026-07-07 | [Doom Slayer with a ...SPEAR?!🔥Let's Play the DLC 【Doom: Dark Ages  \| Revelations】Blind Playthrough!](https://www.youtube.com/watch?v=R4j_Jv_yJog) | [04:27:06](https://www.youtube.com/watch?v=R4j_Jv_yJog&t=16026s) |
@@ -233,13 +234,18 @@
 | 2026-07-27 | [One Piece Booster Box Opening!✨& Building a One Piece Plamo Ship!【Handcam】](https://www.youtube.com/watch?v=1Gjo9aNHL1c) | [02:07:24](https://www.youtube.com/watch?v=1Gjo9aNHL1c&t=7644s), [03:39:22](https://www.youtube.com/watch?v=1Gjo9aNHL1c&t=13162s) |
 | 2026-07-28 | [Time to save the Galaxy!✨【Ratchet & Clank 2: Going Commando】](https://www.youtube.com/watch?v=RZENKtxErwM) | [02:35:41](https://www.youtube.com/watch?v=RZENKtxErwM&t=9341s) |
 | 2026-07-30 | [Cartoons are totally not scary! ...right?!😨【Bendy and the Ink Machine】Blind Playthrough](https://www.youtube.com/watch?v=PIT9lIapyWc) | [01:28:50](https://www.youtube.com/watch?v=PIT9lIapyWc&t=5330s), [03:30:15](https://www.youtube.com/watch?v=PIT9lIapyWc&t=12615s) |
+| 2026-08-05 | [Bubbly Basin is HERE!!🌊【Pokémon Pokopia】Blind Playthrough](https://www.youtube.com/watch?v=XE9Rvwt2u4Y) | [01:09:17](https://www.youtube.com/watch?v=XE9Rvwt2u4Y&t=4157s) |
+| 2026-08-06 | [Building the cutest Under Sea Town✨🌊【Pokémon Pokopia DLC】Blind Playthrough](https://www.youtube.com/watch?v=b1jgQY59lDo) | [03:19:10](https://www.youtube.com/watch?v=b1jgQY59lDo&t=11950s) |
+| 2026-08-08 | [Let a brand new Adventure begin!💫【Super Mario Galaxy 2】Blind Playthrough](https://www.youtube.com/watch?v=b-DW56YCSNY) | [01:18:21](https://www.youtube.com/watch?v=b-DW56YCSNY&t=4701s) |
+| 2026-08-11 | [Four friends exploring the great unknown together!【Big Walk】](https://www.youtube.com/watch?v=ccxISp1Axb8) | [02:57:44](https://www.youtube.com/watch?v=ccxISp1Axb8&t=10664s) |
+| 2026-08-14 | [Fixing the Electronics of my Childhood🔧【ReStory: Chill Electronics Repairs】](https://www.youtube.com/watch?v=sKzJ7_qC6wM) | [00:15:36](https://www.youtube.com/watch?v=sKzJ7_qC6wM&t=936s) |
 
 | Parameter       | Value |
 |-----------------|-------|
 | Search Patterns | `((bless (yo)?u)\|gesund)` |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 332 |
-| Lines Searched  | 3676940 |
-| Generated At    | 2026-08-06 00:46:58 UTC |
-| Latest Live Chat | 2026-08-05 22:34:12 UTC |
+| Results Found   | 339 |
+| Lines Searched  | 3709722 |
+| Generated At    | 2026-08-22 00:38:44 UTC |
+| Latest Live Chat | 2026-08-21 20:06:49 UTC |
