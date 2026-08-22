@@ -2,14 +2,11 @@
 |------|------|------|
 | 2024-05-28 | [【METAL GEAR RISING】First Metal Gear! LET'S GO!!](https://www.youtube.com/watch?v=Qbal2JwdITs) | [4:08:58](https://www.youtube.com/watch?v=Qbal2JwdITs&t=14938s) |
 | 2024-05-31 | [【TEKKEN 8】It's time for Tekken! - First fighting game Friday!](https://www.youtube.com/watch?v=al8yqmfTnDw) | [3:20:33](https://www.youtube.com/watch?v=al8yqmfTnDw&t=12033s) |
-| 2024-06-05 | [【PHASMOPHOBIA】Cute girls hunting ghosts!!](https://www.youtube.com/watch?v=b45MWvna36U) | [42:13](https://www.youtube.com/watch?v=b45MWvna36U&t=2533s), [2:05:37](https://www.youtube.com/watch?v=b45MWvna36U&t=7537s) |
 | 2024-06-29 | [【10K CELEBRATION HANDCAM】Opening over 30 cute blind box figures!](https://www.youtube.com/watch?v=yMqO4zT_Dw8) | [3:18:54](https://www.youtube.com/watch?v=yMqO4zT_Dw8&t=11934s), [3:47:35](https://www.youtube.com/watch?v=yMqO4zT_Dw8&t=13655s) |
 | 2024-06-30 | [【MINECRAFT VSMP】Early morning chill times with the Minecraft server!](https://www.youtube.com/watch?v=7flO9wFnAtg) | [24:18](https://www.youtube.com/watch?v=7flO9wFnAtg&t=1458s) |
-| 2024-06-30 | [【HELLDIVERS 2】It's time to fight some space bugs! LET'S GO!!](https://www.youtube.com/watch?v=RyE0lgcMSjs) | [31:16](https://www.youtube.com/watch?v=RyE0lgcMSjs&t=1876s) |
 | 2024-07-09 | [【ELDEN RING】Is it time for an epic boss fight?! - Shadow of the Erdtree](https://www.youtube.com/watch?v=pScZdmhLwDs) | [3:01:30](https://www.youtube.com/watch?v=pScZdmhLwDs&t=10890s) |
 | 2024-07-19 | [【MINECRAFT VSMP】Am I addicted to Minecraft?](https://www.youtube.com/watch?v=QH1Hc_6s2Io) | [2:28:26](https://www.youtube.com/watch?v=QH1Hc_6s2Io&t=8906s) |
 | 2024-08-03 | [Duck in Minecraft!!【MINECRAFT VSMP】](https://www.youtube.com/watch?v=a-9HDlVMNPE) | [1:02:16](https://www.youtube.com/watch?v=a-9HDlVMNPE&t=3736s) |
-| 2024-08-04 | [【HELLDIVERS 2】Cute girls fighting for space democracy!!](https://www.youtube.com/watch?v=NZO9N_gVFuo) | [48:16](https://www.youtube.com/watch?v=NZO9N_gVFuo&t=2896s), [1:06:02](https://www.youtube.com/watch?v=NZO9N_gVFuo&t=3962s), [1:51:12](https://www.youtube.com/watch?v=NZO9N_gVFuo&t=6672s) |
 | 2024-08-12 | [This game is super WHOLESOME! Don't look at the thumbnail...【STELLAR BLADE】](https://www.youtube.com/watch?v=oNhg6CxA6qQ) | [2:59:10](https://www.youtube.com/watch?v=oNhg6CxA6qQ&t=10750s) |
 | 2024-09-10 | [I love Minecraft! Fun adventures in the server!! 【MINECRAFT VSMP】](https://www.youtube.com/watch?v=-1qcjZjqgjk) | [3:28:39](https://www.youtube.com/watch?v=-1qcjZjqgjk&t=12519s) |
 | 2024-09-17 | [I'm Turning 30 Years Old!! Let's Celebrate🥳🎉 Day 3【BIRTHDAY DONOTHON】](https://www.youtube.com/watch?v=cwMuIbU_YOw) | [6:01:17](https://www.youtube.com/watch?v=cwMuIbU_YOw&t=21677s) |
@@ -40,7 +37,6 @@
 | 2024-12-30 | [Super Easily Jumpscared Duck🦆 & Pro Ghost Hunter Dino🦖 Searching for Ghosts! 【PHASMOPHOBIA】](https://www.youtube.com/watch?v=8CQSmR-Qcw0) | [24:46](https://www.youtube.com/watch?v=8CQSmR-Qcw0&t=1486s), [1:56:02](https://www.youtube.com/watch?v=8CQSmR-Qcw0&t=6962s) |
 | 2025-01-01 | [In The Jungle! - Blind Playthrough【INDIANA JONES AND THE GREAT CIRCLE】](https://www.youtube.com/watch?v=gHCOazsJwt8) | [3:56:48](https://www.youtube.com/watch?v=gHCOazsJwt8&t=14208s) |
 | 2025-01-23 | [Can You Beat Me In Fall Guys?!✨Playing With Viewers!!【FALL GUYS】](https://www.youtube.com/watch?v=Hm0lRtj6fKY) | [21:17](https://www.youtube.com/watch?v=Hm0lRtj6fKY&t=1277s) |
-| 2025-01-26 | [Chaos With Cuties In Mario Party!!✨【SUPER MARIO PARTY JAMBOREE】](https://www.youtube.com/watch?v=W6SAhip8qik) | [33:45](https://www.youtube.com/watch?v=W6SAhip8qik&t=2025s) |
 | 2025-02-21 | [Time To Clean Some Crime!!🧼🫧 No Crimes Being Done Here! Yeyeye!【CRIME SCENE CLEANER】](https://www.youtube.com/watch?v=XqFmkiNRiE8) | [1:53:50](https://www.youtube.com/watch?v=XqFmkiNRiE8&t=6830s) |
 | 2025-02-22 | [Non-Stop Space Horror & Jumpscares!😱【PREY 2017】Blind Playthrough!](https://www.youtube.com/watch?v=zka1kQYTxps) | [53:32](https://www.youtube.com/watch?v=zka1kQYTxps&t=3212s) |
 | 2025-02-23 | [The Space Mimics Can't Hurt Me Right?!😱【PREY 2017】Blind Playthrough!](https://www.youtube.com/watch?v=EJtCkRnkGJ0) | [13:22](https://www.youtube.com/watch?v=EJtCkRnkGJ0&t=802s) |
@@ -63,7 +59,6 @@
 | 2025-04-08 | [Duck Farming!【A Stream About Something】](https://www.youtube.com/watch?v=m8DkcR7XsMU) | [4:17:42](https://www.youtube.com/watch?v=m8DkcR7XsMU&t=15462s) |
 | 2025-04-11 | [Mizutsune & Zoh Shia! Let's Do Some High Rank Hunts✨🏹 Playing w/Viewers【Monster Hunter Wilds】](https://www.youtube.com/watch?v=2NnjD35nais) | [2:17:15](https://www.youtube.com/watch?v=2NnjD35nais&t=8235s) |
 | 2025-04-12 | [Come Hunt With Me!✨🏹 High Rank Hunting w/Viewers【Monster Hunter Wilds】](https://www.youtube.com/watch?v=6ZxbKyL9XXo) | [2:56:54](https://www.youtube.com/watch?v=6ZxbKyL9XXo&t=10614s) |
-| 2025-04-12 | [Cute Girls Going Rock & Stone!!✨ ⛏️【DEEP ROCK GALACTIC】Easter Event Time!](https://www.youtube.com/watch?v=rjtC16FI7Sw) | [46:41](https://www.youtube.com/watch?v=rjtC16FI7Sw&t=2801s) |
 | 2025-04-15 | [Defeating Space Mimics!😱 And Also Getting Jumpscared Every 2 Seconds😅【PREY 2017】Blind Playthrough!](https://www.youtube.com/watch?v=XGcxlcDaZQ4) | [5:23](https://www.youtube.com/watch?v=XGcxlcDaZQ4&t=323s), [4:26:58](https://www.youtube.com/watch?v=XGcxlcDaZQ4&t=16018s) |
 | 2025-04-23 | [The New Adventure Continues!✨【Oblivion Remastered】 Completely Blind Playthrough!](https://www.youtube.com/watch?v=wz8VK5zeNPE) | [1:15:30](https://www.youtube.com/watch?v=wz8VK5zeNPE&t=4530s), [3:14:45](https://www.youtube.com/watch?v=wz8VK5zeNPE&t=11685s) |
 | 2025-04-24 | [First Time In Oblivion✨ Finding The Thieves Guild?!【Oblivion Remastered】 Blind Playthrough](https://www.youtube.com/watch?v=ZM6-Soe9QoU) | [34:13](https://www.youtube.com/watch?v=ZM6-Soe9QoU&t=2053s), [4:20:52](https://www.youtube.com/watch?v=ZM6-Soe9QoU&t=15652s) |
@@ -124,10 +119,8 @@
 | 2025-11-20 | [First Time Playing this Absolutely Amazing Game!✨【Clair Obscur: Expedition 33】Blind Playthrough!](https://www.youtube.com/watch?v=ViiAvNu5UDo) | [6:01:51](https://www.youtube.com/watch?v=ViiAvNu5UDo&t=21711s) |
 | 2025-11-21 | [Playing Factorio for the First Time ...and an Announcement?!【Factorio】](https://www.youtube.com/watch?v=clJwlBy9azM) | [1:04:19](https://www.youtube.com/watch?v=clJwlBy9azM&t=3859s) |
 | 2025-11-24 | [Very First Time Playing Satisfactory!✨Trying to Beat the Game in One Week! 【Satisfactory】](https://www.youtube.com/watch?v=MUgNc8UGhpE) | [1:53:15](https://www.youtube.com/watch?v=MUgNc8UGhpE&t=6795s) |
-| 2025-11-25 | [First Time Playing!✨Trying to Beat the Game in One Week! 【Satisfactory】](https://www.youtube.com/watch?v=3xxLQTjrVRU) | [1:55:53](https://www.youtube.com/watch?v=3xxLQTjrVRU&t=6953s) |
 | 2025-11-26 | [First Time Playing!✨Trying to Beat the Game in One Week! 【Satisfactory】](https://www.youtube.com/watch?v=w2t1Qk8Fx80) | [5:43:23](https://www.youtube.com/watch?v=w2t1Qk8Fx80&t=20603s) |
 | 2025-11-28 | [First Time Playing!✨Trying to Beat the Game in One Week! 【Satisfactory】](https://www.youtube.com/watch?v=G6K2Xi_xnHE) | [1:56:13](https://www.youtube.com/watch?v=G6K2Xi_xnHE&t=6973s) |
-| 2025-11-29 | [First Time Playing!✨Trying to Beat the Game in One Week! 【Satisfactory】](https://www.youtube.com/watch?v=cGmMTI901Cw) | [2:39:29](https://www.youtube.com/watch?v=cGmMTI901Cw&t=9569s) |
 | 2025-11-30 | [First Time Playing!✨Trying to Beat the Game in One Week! 【Satisfactory】The Grand Finale!](https://www.youtube.com/watch?v=CyH0ij373Ew) | [1:26:45](https://www.youtube.com/watch?v=CyH0ij373Ew&t=5205s), [2:41:56](https://www.youtube.com/watch?v=CyH0ij373Ew&t=9716s), [4:56:32](https://www.youtube.com/watch?v=CyH0ij373Ew&t=17792s) |
 | 2025-12-02 | [Time to Dive into my Childhood Strategy Game!✨【Heroes of Might and Magic V】](https://www.youtube.com/watch?v=oXalTpQ9dOU) | [4:11:34](https://www.youtube.com/watch?v=oXalTpQ9dOU&t=15094s) |
 | 2025-12-14 | [Let's go! Starting my Super Hero adventure!🦇✨【Batman: Arkham Origins】Blind Playthrough!](https://www.youtube.com/watch?v=oT3qIUEm4Xk) | [2:54:00](https://www.youtube.com/watch?v=oT3qIUEm4Xk&t=10440s) |
@@ -246,7 +239,7 @@
 | Profile         | kanna |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 339 |
+| Results Found   | 329 |
 | Lines Searched  | 3968717 |
-| Generated At    | 2026-08-22 02:09:28 UTC |
+| Generated At    | 2026-08-22 02:10:19 UTC |
 | Latest Live Chat | 2026-08-21 20:06:49 UTC |
