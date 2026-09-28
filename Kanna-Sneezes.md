@@ -232,6 +232,21 @@
 | 2026-08-08 | [Let a brand new Adventure begin!💫【Super Mario Galaxy 2】Blind Playthrough](https://www.youtube.com/watch?v=b-DW56YCSNY) | [1:18:21](https://www.youtube.com/watch?v=b-DW56YCSNY&t=4701s) |
 | 2026-08-11 | [Four friends exploring the great unknown together!【Big Walk】](https://www.youtube.com/watch?v=ccxISp1Axb8) | [2:57:44](https://www.youtube.com/watch?v=ccxISp1Axb8&t=10664s) |
 | 2026-08-14 | [Fixing the Electronics of my Childhood🔧【ReStory: Chill Electronics Repairs】](https://www.youtube.com/watch?v=sKzJ7_qC6wM) | [15:36](https://www.youtube.com/watch?v=sKzJ7_qC6wM&t=936s) |
+| 2026-08-16 | [Trying Plants vs. Zombies Garden Warfare 2 for the FIRST TIME!✨【PvZ Garden Warfare 2】](https://www.youtube.com/watch?v=bNNXgBgNccA) | [1:02:21](https://www.youtube.com/watch?v=bNNXgBgNccA&t=3741s), [3:41:51](https://www.youtube.com/watch?v=bNNXgBgNccA&t=13311s) |
+| 2026-08-23 | [The Final DLC?!😱Bring it on!!【Dark Souls 2】First time playing!](https://www.youtube.com/watch?v=KdOZO-HBC9o) | [2:09:01](https://www.youtube.com/watch?v=KdOZO-HBC9o&t=7741s), [3:38:12](https://www.youtube.com/watch?v=KdOZO-HBC9o&t=13092s) |
+| 2026-08-24 | [Opening a MTG Bloomburrow Booster Box!✨The cutest Magic set of all time?!【Handcam】& Cozy Knitting!](https://www.youtube.com/watch?v=50-MGUp6Epk) | [1:13:38](https://www.youtube.com/watch?v=50-MGUp6Epk&t=4418s) |
+| 2026-08-27 | [Starting a New Adventure!✨【Ratchet & Clank 3: Up Your Arsenal】](https://www.youtube.com/watch?v=FjOCK_F_xSs) | [1:17:54](https://www.youtube.com/watch?v=FjOCK_F_xSs&t=4674s) |
+| 2026-08-28 | [RADAHN!! How bad can he be...?!😱【Elden Ring】](https://www.youtube.com/watch?v=2-ojGlfPDmM) | [4:45:09](https://www.youtube.com/watch?v=2-ojGlfPDmM&t=17109s) |
+| 2026-08-29 | [It's time to save the Galaxy!💫【Ratchet & Clank 3: Up Your Arsenal】](https://www.youtube.com/watch?v=RXJZ-6GWBec) | [1:30:10](https://www.youtube.com/watch?v=RXJZ-6GWBec&t=5410s), [4:09:51](https://www.youtube.com/watch?v=RXJZ-6GWBec&t=14991s) |
+| 2026-08-30 | [Let's go! Trying to hunt down the elusive Act 3✨【Hollow Knight: Silksong】Blind Playthrough](https://www.youtube.com/watch?v=h5-wivfjb1g) | [1:50:30](https://www.youtube.com/watch?v=h5-wivfjb1g&t=6630s), [3:22:57](https://www.youtube.com/watch?v=h5-wivfjb1g&t=12177s) |
+| 2026-09-01 | [Relax with me as I play the Cutest Pixel game💛【Whisper of the House】](https://www.youtube.com/watch?v=tyUSnCjvr_U) | [2:24:08](https://www.youtube.com/watch?v=tyUSnCjvr_U&t=8648s), [3:48:20](https://www.youtube.com/watch?v=tyUSnCjvr_U&t=13700s) |
+| 2026-09-03 | [Let's React to the The PlayStation State of Play!✨【WATCHALONG】September 3, 2026](https://www.youtube.com/watch?v=AYQZC1qdOgc) | [2:02:43](https://www.youtube.com/watch?v=AYQZC1qdOgc&t=7363s) |
+| 2026-09-06 | [The Blood... it calls to me!!🩸【The Blood of Dawnwalker】Blind Playthrough](https://www.youtube.com/watch?v=8bYVQ9D-UxY) | [2:48:48](https://www.youtube.com/watch?v=8bYVQ9D-UxY&t=10128s), [6:11:34](https://www.youtube.com/watch?v=8bYVQ9D-UxY&t=22294s) |
+| 2026-09-07 | [Knitting super cute Beanies!💛🧶【Handcam】](https://www.youtube.com/watch?v=H12y1lHjN80) | [56:29](https://www.youtube.com/watch?v=H12y1lHjN80&t=3389s) |
+| 2026-09-11 | [It's Vampire Hunting Season!🩸【The Blood of Dawnwalker】Blind Playthrough](https://www.youtube.com/watch?v=DkiOEBSOohU) | [1:23:31](https://www.youtube.com/watch?v=DkiOEBSOohU&t=5011s), [4:56:15](https://www.youtube.com/watch?v=DkiOEBSOohU&t=17775s) |
+| 2026-09-12 | [The Blood Drenching Conclusion to the Journey!🩸【The Blood of Dawnwalker】Blind Playthrough](https://www.youtube.com/watch?v=dVswloByw_s) | [2:53:12](https://www.youtube.com/watch?v=dVswloByw_s&t=10392s) |
+| 2026-09-20 | [Ratchet without ...CLANK?!😱Let's find out how it goes!【Ratchet: Deadlocked】](https://www.youtube.com/watch?v=Pid1oUigBc0) | [6:45:23](https://www.youtube.com/watch?v=Pid1oUigBc0&t=24323s) |
+| 2026-09-21 | [Cute Anime Girl Cards?!✨Let's open a Booster Box and find out!【Handcam】With cozy knitting💛🧶](https://www.youtube.com/watch?v=Ee-SvC4FKSo) | [15:30](https://www.youtube.com/watch?v=Ee-SvC4FKSo&t=930s), [2:08:28](https://www.youtube.com/watch?v=Ee-SvC4FKSo&t=7708s) |
 
 | Parameter       | Value |
 |-----------------|-------|
@@ -239,7 +254,7 @@
 | Profile         | kanna |
 | Window Size     | 60 seconds |
 | Minimum Matches | 5 |
-| Results Found   | 329 |
-| Lines Searched  | 3968717 |
-| Generated At    | 2026-08-22 02:10:19 UTC |
-| Latest Live Chat | 2026-08-21 20:06:49 UTC |
+| Results Found   | 352 |
+| Lines Searched  | 4061010 |
+| Generated At    | 2026-09-28 22:57:30 UTC |
+| Latest Live Chat | 2026-09-22 18:43:44 UTC |
